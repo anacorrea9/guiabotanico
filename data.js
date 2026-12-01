@@ -10487,10 +10487,10 @@ const PLANTAS = [
   {
     "id": 373,
     "familia": "ASTERACEAE",
-    "nome": "Eupatorium sp.",
+    "nome": "Hatschbachiella tweedieana",
     "nomePopular": "",
     "tipo": "Angiosperma",
-    "status": "NE",
+    "status": "LC",
     "raraEndemica": false,
     "cor": [],
     "estagio": [],
@@ -10499,7 +10499,9 @@ const PLANTAS = [
     "identificacao": "Sofia Casali",
     "fotografia": "Sofia Casali",
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
-    "descricao": ""
+    "descricao": "",
+    "autoridade": "(Hook. & Arn.) R.M.King & H.Rob.",
+    "fonteStatus": "CNCFLORA"
   },
   {
     "id": 374,
@@ -10621,10 +10623,10 @@ const PLANTAS = [
     "cor": [],
     "estagio": [],
     "emoji": "🌿",
-    "foto": "fotos/vernonia echioides.jpg",
-    "identificacao": "Sofia Casali",
-    "fotografia": "Ana Carolina Corrêa",
-    "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
+    "foto": "",
+    "identificacao": "",
+    "fotografia": "",
+    "localFotografia": "",
     "descricao": "",
     "autoridade": "Less.",
     "distribuicao": "PR, RS, SC, SP",
@@ -10699,10 +10701,10 @@ const PLANTAS = [
     "cor": [],
     "estagio": [],
     "emoji": "🌿",
-    "foto": "fotos/paronychia revoluta 3x4.jpg",
-    "identificacao": "Sofia Casali",
-    "fotografia": "Ana Carolina Corrêa",
-    "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
+    "foto": "",
+    "identificacao": "",
+    "fotografia": "",
+    "localFotografia": "",
     "descricao": "",
     "autoridade": "C.E.Carneiro & Furlan",
     "distribuicao": "RS",
@@ -19609,12 +19611,13 @@ const PLANTAS = [
     "estagio": [],
     "emoji": "🌿",
     "descricao": "",
-    "autoridade": "",
+    "autoridade": "(Lam.) Kuntze",
     "distribuicao": "",
-    "identificacao": "",
-    "fotografia": "",
-    "localFotografia": "",
-    "fonteStatus": "CNCFLORA"
+    "identificacao": "Sofia Casali",
+    "fotografia": "Ana Carolina Corrêa",
+    "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
+    "fonteStatus": "CNCFLORA",
+    "foto": "fotos/paronychia revoluta 3x4.jpg"
   },
   {
     "id": 787,
@@ -22011,6 +22014,24 @@ const PLANTAS = [
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
+  },
+  {
+    "id": 920,
+    "familia": "ASTERACEAE",
+    "nome": "Chrysolaena propinqua",
+    "nomePopular": "",
+    "tipo": "Angiosperma",
+    "status": "NE",
+    "raraEndemica": false,
+    "cor": [],
+    "estagio": [],
+    "emoji": "🌿",
+    "descricao": "",
+    "autoridade": "(Hieron.) H.Rob.",
+    "foto": "fotos/vernonia echioides.jpg",
+    "identificacao": "Sofia Casali",
+    "fotografia": "Ana Carolina Corrêa",
+    "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC."
   }
 ];
 
