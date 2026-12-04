@@ -28,7 +28,6 @@ const PLANTAS = [
       "Eryngium lacustre Pohl ex Urb.",
       "Eryngium pandanifolium Cham. & Schltdl. var. pandanifolium"
     ],
-    "distribuicao": "DF, GO, MG, MS, PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola",
     "indicadoraEstagio": "Espécie indicadora da vegetação primária e dos estágios médio e avançado de regeneração."
@@ -56,7 +55,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "Planta aromática muito utilizada na medicina popular. Flores pequenas amareladas, muito presente em campos abertos e bordas de mata nos Campos de Altitude do Sul do Brasil.",
     "autoridade": "(Lam.) DC.",
-    "distribuicao": "BA, ES, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "indicadoraEstagio": "Espécie indicadora da vegetação primária e dos estágios médio e avançado de regeneração."
@@ -86,7 +84,6 @@ const PLANTAS = [
       "Aspilia setosa Griseb.",
       "Verbesina montevidensis Spreng."
     ],
-    "distribuicao": "BA, MG, MS, MT, PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -112,7 +109,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "Herbácea perene com flores alaranjadas vistosas. Criticamente ameaçada pela destruição dos campos nativos. Uma das espécies mais emblemáticas dos Campos de Altitude de Santa Catarina.",
     "autoridade": "Seub. ex Schenk",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "fonteStatus": "RS"
@@ -149,7 +145,6 @@ const PLANTAS = [
       "Andropogon lateralis var. incanus (Hack.) Henrard",
       "Andropogon brevis Trin."
     ],
-    "distribuicao": "RS",
     "indicadoraEstagio": "Espécie indicadora da vegetação primária e dos estágios médio e avançado de regeneração."
   },
   {
@@ -175,7 +170,6 @@ const PLANTAS = [
       "Habenaria vaupellii Rchb.f. & Warm.",
       "Bertauxia vaupellii (Rchb.f. & Warm.) Szlach."
     ],
-    "distribuicao": "BA, DF, ES, GO, MG, MS, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -220,7 +214,6 @@ const PLANTAS = [
       "Bermudiana iridifolia (Kunth) Kuntze",
       "Bermudiana bermudiana var. micrantha (Cav.) Kuntze"
     ],
-    "distribuicao": "DF, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -246,7 +239,6 @@ const PLANTAS = [
     "sinonimos": [
       "Baccharis discolor Baker"
     ],
-    "distribuicao": "MG, PR, RJ, RS, SC, SP",
     "formaVida": "Arbusto",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -278,7 +270,6 @@ const PLANTAS = [
       "Lythrum carthagenense Jacq.",
       "Balsamona pinto Vand."
     ],
-    "distribuicao": "AC, AL, AM, AP, BA, CE, DF, ES, GO, MG, MS, MT, PA, PB, PE, PR, RJ, RO, RS, SC, SE, SP, TO",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -307,7 +298,6 @@ const PLANTAS = [
       "Desmodium arinense Hoehne",
       "Hedysarum adscendens Sw."
     ],
-    "distribuicao": "AC, AL, AM, AP, BA, CE, ES, GO, MA, MG, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -388,7 +378,6 @@ const PLANTAS = [
       "Wahlenbergia arida (Kunth) Griseb.",
       "Lobelia megapotamica Spreng."
     ],
-    "distribuicao": "ES, MG, MS, PR, RJ, RS, SC, SE, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -425,7 +414,6 @@ const PLANTAS = [
       "Oxalis rivalis Arechav.",
       "Oxalis rubra A.St.-Hil."
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -483,7 +471,6 @@ const PLANTAS = [
     "sinonimos": [
       "Vaccinium brasiliense Spreng."
     ],
-    "distribuicao": "AL, BA, DF, ES, GO, MG, MT, PE, PR, RJ, RS, SC, SE, SP",
     "formaVida": "Arbusto, Árvore, Subarbusto",
     "substrato": "Terrícola",
     "fonteStatus": "IUCN"
@@ -515,7 +502,6 @@ const PLANTAS = [
       "Verbena minutiflora Briq. ex Moldenke",
       "Verbena isabellei Briq."
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -540,7 +526,6 @@ const PLANTAS = [
       "Rhynchospora stelligera Herter",
       "Dichromena setigera Kunth"
     ],
-    "distribuicao": "BA, GO, MG, MT, PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -562,7 +547,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "L.",
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -625,7 +609,6 @@ const PLANTAS = [
       "Molina cylindrica Less.",
       "Baccharis crispa var. carqueja DC."
     ],
-    "distribuicao": "BA, DF, ES, GO, MG, MS, MT, PE, PR, RJ, RS, SC, SP",
     "formaVida": "Subarbusto",
     "substrato": "Epífita, Rupícola, Terrícola",
     "indicadoraEstagio": "Espécie indicadora do estágio inicial de regeneração."
@@ -648,7 +631,6 @@ const PLANTAS = [
     "sinonimos": [
       "Erigeron bonariensis L."
     ],
-    "distribuicao": "AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -669,7 +651,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Lam.) Lam.",
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -701,7 +682,6 @@ const PLANTAS = [
     "sinonimos": [
       "Chloris petrea Sw."
     ],
-    "distribuicao": "MT, PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -724,7 +704,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "L.",
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "indicadoraEstagio": "Espécie indicadora do estágio inicial de regeneração.",
@@ -753,7 +732,6 @@ const PLANTAS = [
       "Tristegis glutinosa Nees",
       "Muhlenbergia brasiliensis Steud."
     ],
-    "distribuicao": "AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -836,7 +814,6 @@ const PLANTAS = [
       "Senecio amabilis Vell.",
       "Senecio ambrosioides Mart. ex Baker"
     ],
-    "distribuicao": "ES, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Arbusto",
     "identificacao": "",
     "fotografia": "",
@@ -870,7 +847,6 @@ const PLANTAS = [
       "Solanum amarantoides Dunal",
       "Solanum nodiflorum Jacq."
     ],
-    "distribuicao": "AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -912,7 +888,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Meyen",
-    "distribuicao": "BA, DF, ES, GO, MG, MS, MT, PB, PE, PR, RJ, RN, RS, SC, SE, SP",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -934,7 +909,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "F.H. Wigg.",
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -961,7 +935,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(DC.) Triana",
-    "distribuicao": "AM, BA, DF, ES, GO, MG, MS, MT, PB, PI, PR, RJ, SC, SP",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -987,7 +960,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Burkart",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -1011,7 +983,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Miotto",
-    "distribuicao": "PR, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -1046,7 +1017,6 @@ const PLANTAS = [
     "sinonimos": [
       "Adesmia ciliata var. graminetorum Burkart"
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "indicadoraEstagio": "Espécie indicadora da vegetação primária e dos estágios médio e avançado de regeneração."
@@ -1072,7 +1042,6 @@ const PLANTAS = [
     "sinonimos": [
       "Adesmia psoraleoides var. glabrata Benth."
     ],
-    "distribuicao": "PR, SC",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -1119,7 +1088,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Poir.) DC.",
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -1145,7 +1113,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Vogel",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Arbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -1169,7 +1136,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Miotto",
-    "distribuicao": "PR, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -1195,7 +1161,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Burkart",
-    "distribuicao": "SC",
     "formaVida": "Subarbusto",
     "substrato": "Rupícola",
     "identificacao": "",
@@ -1227,7 +1192,6 @@ const PLANTAS = [
       "Aechmea guaratubensis E.Pereira",
       "Ortgiesia recurvata (Klotzsch) L.B.Sm. & W.J.Kress"
     ],
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Epífita, Rupícola, Terrícola",
     "identificacao": "",
@@ -1290,7 +1254,6 @@ const PLANTAS = [
       "Axonopus ulei (Hack.) Dedecca",
       "Axonopus perlongus G.A. Black"
     ],
-    "distribuicao": "AC, AM, BA, DF, ES, GO, MA, MG, MS, MT, PA, PE, PI, PR, RJ, RO, RS, SC, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -1340,7 +1303,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Roseng. et al.",
-    "distribuicao": "MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Aquática, Terrícola",
     "identificacao": "",
@@ -1365,7 +1327,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Hack. ex L.B.Sm.",
-    "distribuicao": "MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Aquática, Terrícola",
     "identificacao": "",
@@ -1402,7 +1363,6 @@ const PLANTAS = [
       "Anagallis tenella var. filiformis A. St.-Hil. & Girard",
       "Anagallis filiformis Cham. & Schltdl."
     ],
-    "distribuicao": "PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "indicadoraEstagio": "Espécie indicadora da vegetação primária e dos estágios médio e avançado de regeneração."
@@ -1424,7 +1384,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Spreng. ex Nees",
-    "distribuicao": "ES, MG, PR, RJ, RS, SC, SP",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -1480,7 +1439,6 @@ const PLANTAS = [
       "Diplothemium campestre var. glaziovii Dammer",
       "Diplothemium campestre Mart."
     ],
-    "distribuicao": "BA, DF, GO, MA, MG, MS, MT, PR, SP, TO",
     "formaVida": "Palmeira",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -1509,7 +1467,6 @@ const PLANTAS = [
       "Avena quadridentula Döll",
       "Chascolytrum neobulbosum Funez"
     ],
-    "distribuicao": "MG, PR, RJ, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -1540,7 +1497,6 @@ const PLANTAS = [
       "Andropogon leucostachyus var. typicus Hack.",
       "Andropogon virginicus Trin."
     ],
-    "distribuicao": "AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -1568,7 +1524,6 @@ const PLANTAS = [
     "sinonimos": [
       "Andropogon ternatus subsp. macrothrix (Trin.) Hack."
     ],
-    "distribuicao": "BA, DF, ES, GO, MG, MT, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -1603,7 +1558,6 @@ const PLANTAS = [
       "Andropogon virgatum Desv.",
       "Hypogynium virgatum (Desv.) Dandy"
     ],
-    "distribuicao": "AM, AP, BA, DF, GO, MA, MG, MS, MT, PA, PI, PR, RN, RS, SC, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -1628,7 +1582,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Spreng.",
-    "distribuicao": "MS, PR, RS, SC",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -1657,7 +1610,6 @@ const PLANTAS = [
     "sinonimos": [
       "Apoclada diversa McClure & L.B.Sm."
     ],
-    "distribuicao": "PR, SC, SP",
     "formaVida": "Bambu",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -1771,7 +1723,6 @@ const PLANTAS = [
       "Chrysocoma aphylla Vell.",
       "Chrysocoma nuda Vell."
     ],
-    "distribuicao": "BA, MG, PR, SP",
     "formaVida": "Subarbusto",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -1797,7 +1748,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "A.S.Oliveira & Marchiori",
-    "distribuicao": "RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -1829,7 +1779,6 @@ const PLANTAS = [
       "Baccharis bracteata Hook. & Arn.",
       "Baccharis tandilensis Speg."
     ],
-    "distribuicao": "BA, DF, ES, GO, MG, MS, MT, PR, RJ, RS, SC, SP",
     "formaVida": "Arbusto",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -1860,7 +1809,6 @@ const PLANTAS = [
     "localFotografia": "",
     "descricao": "",
     "autoridade": "Baker",
-    "distribuicao": "RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Rupícola, Terrícola",
     "indicadoraEstagio": "Espécie indicadora da vegetação primária e dos estágios médio e avançado de regeneração."
@@ -1884,7 +1832,6 @@ const PLANTAS = [
     "sinonimos": [
       "Baccharis barrosoana Mattos"
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Arbusto",
     "substrato": "Rupícola",
     "identificacao": "",
@@ -1915,7 +1862,6 @@ const PLANTAS = [
     "sinonimos": [
       "Baccharis villosa Heering"
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -1944,7 +1890,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "G.Heiden & Macias",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "indicadoraEstagio": "Espécie indicadora da vegetação primária e dos estágios médio e avançado de regeneração."
@@ -1976,7 +1921,6 @@ const PLANTAS = [
       "Baccharis subopposita var. affinis (DC.) Baker",
       "Baccharis tridentata var. deltoidea (Baker) Heering"
     ],
-    "distribuicao": "DF, GO, MG, MS, MT, PR, RJ, RS, SC, SP",
     "formaVida": "Subarbusto",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -2099,7 +2043,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "(Trin.) L. Essi, Longhi-Wagner & Souza-Chies",
-    "distribuicao": "ES, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -2197,7 +2140,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "Trin. ex Nees",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "indicadoraEstagio": "Espécie indicadora da vegetação primária e dos estágios médio e avançado de regeneração."
@@ -2219,7 +2161,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Döll",
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -2244,7 +2185,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Cham. & Schltdl.",
-    "distribuicao": "BA, DF, GO, MG, MS, MT, PE, PR, SP",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Hemiparasita, Rupícola, Terrícola",
     "identificacao": "",
@@ -2307,7 +2247,6 @@ const PLANTAS = [
       "Isolepis coarctata Torr.",
       "Bulbostylis capillaris var. genuina Osten"
     ],
-    "distribuicao": "AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -2363,7 +2302,6 @@ const PLANTAS = [
       "Stenophyllus hirtellus (Schrad. ex Schult.) H.Pfeiff.",
       "Scirpus uleanus Boeckeler"
     ],
-    "distribuicao": "AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "indicadoraEstagio": "Espécie indicadora da vegetação primária e dos estágios médio e avançado de regeneração."
@@ -2397,7 +2335,6 @@ const PLANTAS = [
       "Scirpus sphaerocephalus Boeckeler",
       "Bulbostylis setifolia (Boeckeler) Beetle"
     ],
-    "distribuicao": "BA, DF, ES, GO, MG, MS, MT, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -2425,7 +2362,6 @@ const PLANTAS = [
     "sinonimos": [
       "Ayenia hatschbachii (Cristóbal) Byng & Christenh."
     ],
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -2476,7 +2412,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Baker",
-    "distribuicao": "RS, SC",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -2508,7 +2443,6 @@ const PLANTAS = [
     "sinonimos": [
       "Calamagrostis viridiflavescens (Poir.) Steud."
     ],
-    "distribuicao": "ES, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -2559,7 +2493,6 @@ const PLANTAS = [
       "Petunia selloviana Sendn.",
       "Petunia alpicola L.B.Sm. & Downs"
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -2583,7 +2516,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Mattos) D. Legrand",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Arbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -2611,7 +2543,6 @@ const PLANTAS = [
     "sinonimos": [
       "Perianthopodus espelina Silva Manso"
     ],
-    "distribuicao": "BA, CE, DF, ES, GO, MG, MS, MT, PR, SP, TO",
     "formaVida": "Liana/volúvel/trepadeira",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -2668,7 +2599,6 @@ const PLANTAS = [
       "Carex bonariensis Desf. ex Poir. var. bonariensis",
       "Carex compressa Vahl ex Kunth"
     ],
-    "distribuicao": "MG, PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -2704,7 +2634,6 @@ const PLANTAS = [
       "Cereus bonariensis C.F.Först.",
       "Cereus calvescens DC."
     ],
-    "distribuicao": "MG, PR, RJ, RS, SC, SP",
     "formaVida": "Arbusto, Árvore, Suculenta",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -2760,7 +2689,6 @@ const PLANTAS = [
       "Chaptalia sinuata (Less.) Baker",
       "Chaptalia integrifolia (Cass.) Baker"
     ],
-    "distribuicao": "AL, BA, DF, ES, GO, MG, MS, MT, PR, RJ, RS, SC, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -2842,7 +2770,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "L.G.Clark",
-    "distribuicao": "SC",
     "formaVida": "Bambu",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -2971,7 +2898,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Swallen",
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -3002,7 +2928,6 @@ const PLANTAS = [
       "Oxydectes heterodoxa (Baill.) Kuntze",
       "Oxydectes debilis (Müll.Arg.) Kuntze"
     ],
-    "distribuicao": "PR, SC, SP",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -3026,7 +2951,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Epling",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -3053,7 +2977,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Lourteig",
-    "distribuicao": "PR",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -3147,7 +3070,6 @@ const PLANTAS = [
       "Cyperus phymatodes var. heermannii (Buckley) S.Watson",
       "Cyperus tenorii C.Presl"
     ],
-    "distribuicao": "AM, BA, CE, DF, MA, MG, MS, MT, PA, PE, PR, RJ, RN, RO, RS, SC, SE, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -3215,7 +3137,6 @@ const PLANTAS = [
       "Cyperus laticulmis Spreng.",
       "Cyperus leptos Schult."
     ],
-    "distribuicao": "AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Aquática, Terrícola",
     "identificacao": "",
@@ -3259,7 +3180,6 @@ const PLANTAS = [
       "Cyperus usterii Palla",
       "Cyperus consanguineus var. varius (Boeckeler) Kük."
     ],
-    "distribuicao": "MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -3303,7 +3223,6 @@ const PLANTAS = [
       "Scirpus elegans Salisb.",
       "Cyperus luzulae var. minor Boeckeler"
     ],
-    "distribuicao": "AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Aquática, Terrícola",
     "identificacao": "",
@@ -3345,7 +3264,6 @@ const PLANTAS = [
       "Cyperus trispicatus Boeckeler",
       "Cyperus kunthianus Nees"
     ],
-    "distribuicao": "BA, ES, GO, MG, PE, PR, RJ, RN, RS, SC, SE, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -3420,7 +3338,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Schltr.",
-    "distribuicao": "MG, PR, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -3483,7 +3400,6 @@ const PLANTAS = [
       "Danthonia tenuifolia Döll",
       "Danthonia charruana Swallen"
     ],
-    "distribuicao": "ES, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -3629,7 +3545,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Fontella & Valente",
-    "distribuicao": "PR",
     "formaVida": "Liana/volúvel/trepadeira",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -3676,7 +3591,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "A.St.-Hil.",
-    "distribuicao": "MG",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -3734,7 +3648,6 @@ const PLANTAS = [
     "sinonimos": [
       "Dyckia ibicuiensis Strehl"
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva, Suculenta",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -3762,7 +3675,6 @@ const PLANTAS = [
     "sinonimos": [
       "Prionophyllum maritimum (Baker) Mez"
     ],
-    "distribuicao": "RS",
     "formaVida": "Erva, Suculenta",
     "substrato": "Rupícola",
     "identificacao": "",
@@ -3790,7 +3702,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "L.B.Sm. & Reitz",
-    "distribuicao": "SC",
     "formaVida": "Erva, Suculenta",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -3816,7 +3727,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "L.B.Sm.",
-    "distribuicao": "RS, SC",
     "formaVida": "Erva, Suculenta",
     "substrato": "Rupícola",
     "identificacao": "",
@@ -3877,7 +3787,6 @@ const PLANTAS = [
       "Scirpus striatulus (É. Desv.) Griseb.",
       "Eleocharis aciculariformis Greenm."
     ],
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Aquática",
     "identificacao": "",
@@ -3902,7 +3811,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Barros",
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Aquática",
     "identificacao": "",
@@ -3935,7 +3843,6 @@ const PLANTAS = [
       "Eleocharis grandis (Nees) Boeckeler",
       "Scirpus grandis (Nees) Kuntze"
     ],
-    "distribuicao": "DF, MG, MS, PI, PR, RO, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Aquática, Terrícola",
     "identificacao": "",
@@ -3966,7 +3873,6 @@ const PLANTAS = [
       "Scirpus subarticulatus (Nees) Kuntze",
       "Scirpus widgrenii (Boeckeler) Kuntze"
     ],
-    "distribuicao": "MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Aquática",
     "identificacao": "",
@@ -4047,7 +3953,6 @@ const PLANTAS = [
       "Epidendrum versicolor Hoehne & Schltr.",
       "Epidendrum longihastatum Barb.Rodr."
     ],
-    "distribuicao": "AL, AM, AP, BA, CE, DF, ES, GO, MG, MS, PA, PB, PE, PR, RJ, RR, RS, SC, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -4073,7 +3978,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Kunth",
-    "distribuicao": "MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Aquática",
     "identificacao": "",
@@ -4106,7 +4010,6 @@ const PLANTAS = [
       "Eriocaulon ligulatum (Vell.) L.B.Sm. var. ligulatum",
       "Dupatya ligulata Vell."
     ],
-    "distribuicao": "ES, MG, SP",
     "formaVida": "Erva",
     "substrato": "Aquática",
     "identificacao": "",
@@ -4138,7 +4041,6 @@ const PLANTAS = [
       "Saccharum holcoides (Nees) Hack.",
       "Saccharum holcoides var. penicillare Hack."
     ],
-    "distribuicao": "DF, GO, MG, MS, MT, PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -4163,7 +4065,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Swallen",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -4188,7 +4089,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Benth.",
-    "distribuicao": "GO, MG, MS, PR, SC, SP",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -4237,7 +4137,6 @@ const PLANTAS = [
     "sinonimos": [
       "Eryngium longibractum M. Hiroe"
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -4268,7 +4167,6 @@ const PLANTAS = [
       "Eryngium floribundum var. serroides Urb.",
       "Eryngium floribundum var. angustifolium Urb."
     ],
-    "distribuicao": "DF, GO, MG, MS, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -4298,7 +4196,6 @@ const PLANTAS = [
     "sinonimos": [
       "Eryngium schwackeanum Urb. ex H.Wolff"
     ],
-    "distribuicao": "BA, MG, MS, PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -4324,7 +4221,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Dusén & H.Wolff",
-    "distribuicao": "PR, RS",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -4347,7 +4243,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Mathias & Constance",
-    "distribuicao": "RS",
     "formaVida": "Erva",
     "substrato": "Rupícola",
     "identificacao": "",
@@ -4374,7 +4269,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Mathias & Constance",
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -4408,7 +4302,6 @@ const PLANTAS = [
     "sinonimos": [
       "Eryngium reitzii Mathias & Constance"
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "status": "EN",
@@ -4438,7 +4331,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "H.Wolff",
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "raraEndemica": true,
@@ -4469,7 +4361,6 @@ const PLANTAS = [
       "Esterhazya petiolata Barringer",
       "Virgularia campestris Mart."
     ],
-    "distribuicao": "BA, DF, ES, GO, MA, MG, MS, MT, PR, RJ, RS, SC, SP",
     "formaVida": "Arbusto, Erva, Subarbusto",
     "substrato": "Hemiparasita, Rupícola, Terrícola",
     "identificacao": "",
@@ -4494,7 +4385,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "D.Legrand",
-    "distribuicao": "SC",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -4671,7 +4561,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Epling",
-    "distribuicao": "RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -4777,7 +4666,6 @@ const PLANTAS = [
     "sinonimos": [
       "Xeraea graminea (Moq.) Kuntze"
     ],
-    "distribuicao": "MG, MS, MT, PR, RS, SC, SP, TO",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -4808,7 +4696,6 @@ const PLANTAS = [
       "Gomphrena pulcherrima (Chodat) Chodat & Hassl.",
       "Gomphrena arborescens subsp. intermedia Stuchlik"
     ],
-    "distribuicao": "DF, GO, MG, MS, MT, PR, SP",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -4859,7 +4746,6 @@ const PLANTAS = [
     "sinonimos": [
       "Xeraea schlechtendaliana (Mart.) Kuntze"
     ],
-    "distribuicao": "RS",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -4886,7 +4772,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Munro ex Döll) Ekman",
-    "distribuicao": "DF, MG, MS, MT, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -4918,7 +4803,6 @@ const PLANTAS = [
       "Habenaria arechavaletae Kraenzl.",
       "Habenaria obovatipetala Schltr."
     ],
-    "distribuicao": "MG, RJ, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -4973,7 +4857,6 @@ const PLANTAS = [
       "Keithia nitida Benth.",
       "Hedeoma nitida (Benth.) Briq."
     ],
-    "distribuicao": "ES, MG, PR, RJ, RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -5005,7 +4888,6 @@ const PLANTAS = [
     "fotografia": "",
     "localFotografia": "",
     "indicadoraEstagio": "Espécie indicadora da vegetação primária e dos estágios médio e avançado de regeneração.",
-    "distribuicao": "BA, CE, DF, GO, MG, MS, MT, PE, PI, PR, RJ, RS, SP, TO",
     "formaVida": "Arbusto, Erva, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -5030,7 +4912,6 @@ const PLANTAS = [
     "localFotografia": "",
     "descricao": "",
     "autoridade": "Mondin",
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "raraEndemica": true,
@@ -5063,7 +4944,6 @@ const PLANTAS = [
       "Hydrocotyle ranunculoides var. inciso-crenata Urb.",
       "Hydrocotyle ranunculoides var. natans (Cirillo) Urb."
     ],
-    "distribuicao": "AM, BA, DF, ES, MG, MS, MT, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Aquática",
     "identificacao": "",
@@ -5095,7 +4975,6 @@ const PLANTAS = [
       "Panicum pernambucense (Spreng.) Mez ex Pilg.",
       "Panicum urticans L.B.Sm. & Wassh."
     ],
-    "distribuicao": "BA, ES, GO, MG, MS, MT, PB, PE, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Aquática, Terrícola",
     "identificacao": "",
@@ -5146,7 +5025,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Deble, A.S. Oliveira & Marchiori",
-    "distribuicao": "RS",
     "formaVida": "Subarbusto",
     "substrato": "Rupícola",
     "identificacao": "",
@@ -5180,7 +5058,6 @@ const PLANTAS = [
       "Juncus densiflorus var. pohlii (Steud.) Buchenau",
       "Juncus pohlii Steud."
     ],
-    "distribuicao": "BA, ES, GO, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -5204,7 +5081,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "L.",
-    "distribuicao": "ES, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -5247,7 +5123,6 @@ const PLANTAS = [
       "Juncus timotensis Barros",
       "Juncus sellovianus Kunth"
     ],
-    "distribuicao": "BA, GO, MG, PE, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "indicadoraEstagio": "Espécie indicadora da vegetação primária e dos estágios médio e avançado de regeneração."
@@ -5316,7 +5191,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Burkart",
-    "distribuicao": "MG, PR, RS, SC, SP",
     "formaVida": "Erva, Liana/volúvel/trepadeira",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -5346,7 +5220,6 @@ const PLANTAS = [
     "sinonimos": [
       "Lathyrus sessilifolius Hook. & Arn."
     ],
-    "distribuicao": "RS",
     "formaVida": "Erva, Liana/volúvel/trepadeira",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -5370,7 +5243,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Vogel",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -5397,7 +5269,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Hassl.",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva, Liana/volúvel/trepadeira",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -5425,7 +5296,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Burkart",
-    "distribuicao": "PR, RS",
     "formaVida": "Erva, Liana/volúvel/trepadeira",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -5502,7 +5372,6 @@ const PLANTAS = [
       "Miconia erostrata (DC.) R.Goldenb.",
       "Leandra erostrata var. minor Cogn."
     ],
-    "distribuicao": "MG, PR, RJ, RS, SC, SP",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -5532,7 +5401,6 @@ const PLANTAS = [
       "Rhipsalis sarmentacea Otto & A.Dietr.",
       "Cereus lumbricoides Lem."
     ],
-    "distribuicao": "MG, PR, RS, SC, SP",
     "formaVida": "Erva, Suculenta",
     "substrato": "Epífita, Rupícola",
     "identificacao": "",
@@ -5561,7 +5429,6 @@ const PLANTAS = [
     "sinonimos": [
       "Linum organense var. smithii Mildner"
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -5596,7 +5463,6 @@ const PLANTAS = [
       "Lippia paraguariensis Briq.",
       "Lippia claussenii Turcz."
     ],
-    "distribuicao": "AM, DF, GO, MG, MS, MT, PA, PR, RO, SP, TO",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -5623,7 +5489,6 @@ const PLANTAS = [
     "sinonimos": [
       "Lupinus setifolius Planchuelo & Dunn"
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -5651,7 +5516,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "C.P.Sm.",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -5679,7 +5543,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "Planchuelo",
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "raraEndemica": true,
@@ -5702,7 +5565,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "C.P.Sm.",
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -5731,7 +5593,6 @@ const PLANTAS = [
     "sinonimos": [
       "Luzula campestris var. ulei (Buchenau) Barros"
     ],
-    "distribuicao": "MG, RJ, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -5829,7 +5690,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "M.T.Strong",
-    "distribuicao": "PR, SC, SP",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -5863,7 +5723,6 @@ const PLANTAS = [
       "Phaseolus prostratus Hassler",
       "Phaseolus prostratus Benth."
     ],
-    "distribuicao": "GO, MG, MS, PR, RS, SC, SP",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -5913,7 +5772,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Cham.) Benth.",
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Hemiparasita, Terrícola",
     "identificacao": "",
@@ -5943,7 +5801,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "Valls & Barcellos",
-    "distribuicao": "PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "fonteStatus": "MMA",
@@ -5967,7 +5824,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Papp",
-    "distribuicao": "RS",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -5991,7 +5847,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "L.B.Sm.",
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6022,7 +5877,6 @@ const PLANTAS = [
     "sinonimos": [
       "Microchloa setacea R.Br."
     ],
-    "distribuicao": "BA, DF, GO, MA, MG, MS, MT, PR, RS, SC, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6052,7 +5906,6 @@ const PLANTAS = [
       "Mimosa trachycarpa Benth.",
       "Mimosa amphigena Burkart"
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6079,7 +5932,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Benth.",
-    "distribuicao": "MS, PR, RS, SC, SP",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6103,7 +5955,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Vell.",
-    "distribuicao": "MG, MS, PR, RJ, RS, SC, SP",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6130,7 +5981,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Barneby",
-    "distribuicao": "PR",
     "formaVida": "Arbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6156,7 +6006,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Benth.",
-    "distribuicao": "DF, GO, MG, MS, MT, PR, RS, SC, SP, TO",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6182,7 +6031,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Barneby",
-    "distribuicao": "PR",
     "formaVida": "Arbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6209,7 +6057,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Barneby",
-    "distribuicao": "PR",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6237,7 +6084,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Chodat & Hassl.",
-    "distribuicao": "MS, PR, RS, SC",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6261,7 +6107,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Barneby",
-    "distribuicao": "PR",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6288,7 +6133,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Benth.",
-    "distribuicao": "MG, PR, RS, SC, SP",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6313,7 +6157,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Burkart",
-    "distribuicao": "PR",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6364,7 +6207,6 @@ const PLANTAS = [
     "sinonimos": [
       "Stipa brasiliensis A. Zanin & Longh-Wagner"
     ],
-    "distribuicao": "RS",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6393,7 +6235,6 @@ const PLANTAS = [
     "sinonimos": [
       "Stipa planaltina A. Zanin & Longhi-Wagner"
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6425,7 +6266,6 @@ const PLANTAS = [
       "Stipa nutans var. quinqueciliata Roseng. & Izag.",
       "Stipa quinqueciliata (Roseng. & Izag.) Zanin & Izag."
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6452,7 +6292,6 @@ const PLANTAS = [
     "sinonimos": [
       "Stipa rhizomata A. Zanin & Longhi-Wagner"
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6483,7 +6322,6 @@ const PLANTAS = [
     "sinonimos": [
       "Stipa sellowiana Nees ex Trin.& Rupr."
     ],
-    "distribuicao": "MG, PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6511,7 +6349,6 @@ const PLANTAS = [
     "sinonimos": [
       "Stipa tenuiculmis Hack."
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6538,7 +6375,6 @@ const PLANTAS = [
     "sinonimos": [
       "Stipa vallsii A. Zanin & LonghiWagner"
     ],
-    "distribuicao": "PR, RS",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6565,7 +6401,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Chautems",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Epífita",
     "identificacao": "",
@@ -6589,7 +6424,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "A.A.Cocucci",
-    "distribuicao": "PR",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6626,7 +6460,6 @@ const PLANTAS = [
       "Oxalis obcordata Norlind",
       "Oxalis strigulosa Progel"
     ],
-    "distribuicao": "MG, PR, RJ, SC, SP",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -6650,7 +6483,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Fontella & Marquete",
-    "distribuicao": "SC",
     "formaVida": "Liana/volúvel/trepadeira",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6678,7 +6510,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Hoehne",
-    "distribuicao": "PR, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6703,7 +6534,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Malme",
-    "distribuicao": "MG, PR, RJ, RS, SC, SP",
     "formaVida": "Subarbusto",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -6731,7 +6561,6 @@ const PLANTAS = [
     "localFotografia": "",
     "descricao": "",
     "autoridade": "Moldenke",
-    "distribuicao": "PR",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "raraEndemica": true,
@@ -6780,7 +6609,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Zuloaga, Morrone & Valls",
-    "distribuicao": "SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6912,7 +6740,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Cabrera",
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6940,7 +6767,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Less.",
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6965,7 +6791,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Cabrera",
-    "distribuicao": "RS",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -6992,7 +6817,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Cabrera",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7034,7 +6858,6 @@ const PLANTAS = [
       "Notocactus catarinensis (F.Ritter) S.Theun.",
       "Parodia catarinensis (F.Ritter) F.H.Brandt"
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Subarbusto, Suculenta",
     "substrato": "Rupícola",
     "identificacao": "",
@@ -7095,7 +6918,6 @@ const PLANTAS = [
       "Notocactus graessneri f. microdasys P.J.Braun",
       "Parodia haselbergii f. microdasys (P.J.Braun) P.J.Braun"
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Rupícola",
     "identificacao": "",
@@ -7132,7 +6954,6 @@ const PLANTAS = [
       "Peronocactus linkii (Lehm.) Doweld",
       "Notocactus megapotamicus Osten ex Herter"
     ],
-    "distribuicao": "RS",
     "formaVida": "Erva, Suculenta",
     "substrato": "Rupícola",
     "identificacao": "",
@@ -7179,7 +7000,6 @@ const PLANTAS = [
       "Parodia paraguayensis  Speg.",
       "Parodia ottonis var. tortuosa (Link & Otto) N.P.Taylor"
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva, Subarbusto, Suculenta",
     "substrato": "Rupícola",
     "identificacao": "",
@@ -7224,7 +7044,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Canto-Dorow et al.",
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7251,7 +7070,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Canto-Dorow et al.",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7276,7 +7094,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Hack.",
-    "distribuicao": "AM, GO, MG, MS, PR, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7301,7 +7118,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Dusén ex Swallen",
-    "distribuicao": "PR, SC, SP",
     "formaVida": "Erva",
     "substrato": "Rupícola",
     "identificacao": "",
@@ -7329,7 +7145,6 @@ const PLANTAS = [
     "sinonimos": [
       "Paspalum doellii Chase ex Filg."
     ],
-    "distribuicao": "DF, GO, MG, MS, PR, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7357,7 +7172,6 @@ const PLANTAS = [
     "sinonimos": [
       "Paspalum proximum Mez"
     ],
-    "distribuicao": "BA, DF, GO, MA, MG, MS, MT, PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7382,7 +7196,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Mez",
-    "distribuicao": "MS, PR, RS",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7407,7 +7220,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Lindm.",
-    "distribuicao": "MS, PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7432,7 +7244,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Nees ex Steud.",
-    "distribuicao": "BA, GO, MG, MT, PR, RS, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7457,7 +7268,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Nees",
-    "distribuicao": "DF, GO, MG, MS, MT, PR, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7481,7 +7291,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Nees ex Steud.",
-    "distribuicao": "PR, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7516,7 +7325,6 @@ const PLANTAS = [
       "Paspalum caperatum Swallen",
       "Paspalum paranaense Swallen"
     ],
-    "distribuicao": "DF, GO, MG, MS, MT, PR, RS, SC, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7543,7 +7351,6 @@ const PLANTAS = [
     "sinonimos": [
       "Paspalum perspicinervium Renvoize"
     ],
-    "distribuicao": "MG, PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7569,7 +7376,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Trin.",
-    "distribuicao": "BA, DF, GO, MA, MG, MS, MT, PA, PR, RJ, RS, SC, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7595,7 +7401,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Chase ex Send. & A.G.Burm.",
-    "distribuicao": "ES, MG, RJ, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7622,7 +7427,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Nees ex Trin.",
-    "distribuicao": "AM, DF, GO, MA, MG, MS, MT, PR, RR, SC, SP",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -7647,7 +7451,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Nees",
-    "distribuicao": "BA, DF, ES, GO, MG, MS, MT, PA, PE, PR, RJ, RN, RR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7671,7 +7474,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Barreto",
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7698,7 +7500,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Swallen",
-    "distribuicao": "PR",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -7725,7 +7526,6 @@ const PLANTAS = [
     "sinonimos": [
       "Paspalum indutum Swallen"
     ],
-    "distribuicao": "DF, GO, MS, PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7752,7 +7552,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Mast.",
-    "distribuicao": "MS, PR, SP",
     "formaVida": "Liana/volúvel/trepadeira",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7811,7 +7610,6 @@ const PLANTAS = [
       "Peperomia galioides var. umbrosa Henschen",
       "Peperomia mollugo Willd."
     ],
-    "distribuicao": "BA, ES, GO, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Epífita, Rupícola, Terrícola",
     "identificacao": "",
@@ -7834,7 +7632,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Cabrera",
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7875,7 +7672,6 @@ const PLANTAS = [
       "Periandra racemosa Benth.",
       "Periandra angustifolia Benth."
     ],
-    "distribuicao": "AL, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, SE, SP, TO",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7905,7 +7701,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "T.Ando & Hashim.",
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "raraEndemica": true,
@@ -7932,7 +7727,6 @@ const PLANTAS = [
     "sinonimos": [
       "Gomphrena jubata (Mart.) Moq."
     ],
-    "distribuicao": "BA, DF, GO, MG, MS, MT, PR, RO, SP, TO",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7959,7 +7753,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "L.B.Sm.",
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -7984,7 +7777,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Muj.-Sall. & Longhi-Wagner",
-    "distribuicao": "SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -8013,7 +7805,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Trin. & Rupr.) Hack. ex Arechav.",
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -8079,7 +7870,6 @@ const PLANTAS = [
       "Plantago macrostachya Decne.",
       "Plantago accrescens Pilg."
     ],
-    "distribuicao": "DF, MG, MS, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -8108,7 +7898,6 @@ const PLANTAS = [
     "sinonimos": [
       "Plantago selloi J.A.Schmidt"
     ],
-    "distribuicao": "DF, PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -8138,7 +7927,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "Decne.",
-    "distribuicao": "MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "fonteStatus": "CNCFLORA",
@@ -8168,7 +7956,6 @@ const PLANTAS = [
       "Plantago paralias Decne.",
       "Plantago hypolasia Pilg."
     ],
-    "distribuicao": "MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -8213,7 +8000,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Pilg.",
-    "distribuicao": "MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -8242,7 +8028,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Swallen",
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -8358,7 +8143,6 @@ const PLANTAS = [
     "sinonimos": [
       "Persicaria meisneriana (Cham. & Schltdl.) M.Gómez"
     ],
-    "distribuicao": "BA, DF, GO, MG, MS, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Aquática",
     "identificacao": "",
@@ -8407,7 +8191,6 @@ const PLANTAS = [
       "Polytrichum alticaule Müll. Hal.",
       "Polytrichum assimile Hampe"
     ],
-    "distribuicao": "AM, BA, DF, ES, GO, MG, PR, RJ, RO, RR, RS, SC, SP",
     "formaVida": "Tufo",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -8462,7 +8245,6 @@ const PLANTAS = [
       "Ecclinusa brevipes Pierre",
       "Ecclinusa pumila (Chodat & Hassl.) Cronquist"
     ],
-    "distribuicao": "BA, DF, GO, MG, MS, MT, PR, SP",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -8488,7 +8270,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "L.B.Sm.",
-    "distribuicao": "PR, SC",
     "formaVida": "Erva",
     "substrato": "Rupícola",
     "identificacao": "",
@@ -8514,7 +8295,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Boeckeler",
-    "distribuicao": "BA, DF, GO, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -8569,7 +8349,6 @@ const PLANTAS = [
     "sinonimos": [
       "Rhynchospora multiflora Nees"
     ],
-    "distribuicao": "BA, GO, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -8628,7 +8407,6 @@ const PLANTAS = [
       "Saccharum balansae (Hack.) Roberty",
       "Saccharum giganteum Trin. ex Hack."
     ],
-    "distribuicao": "BA, DF, ES, GO, MG, MS, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -8660,7 +8438,6 @@ const PLANTAS = [
       "Panicum vilvoides Trin.",
       "Sacciolepis strumosa (C.Presl) Chase"
     ],
-    "distribuicao": "AM, BA, CE, ES, GO, MA, MG, MS, MT, PA, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Aquática, Terrícola",
     "identificacao": "",
@@ -8689,7 +8466,6 @@ const PLANTAS = [
     "sinonimos": [
       "Salvia reitzii Epling"
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -8722,7 +8498,6 @@ const PLANTAS = [
       "Andropogon consanguineus var. genuinus Hack.",
       "Andropogon consanguineus var. humilior Hack."
     ],
-    "distribuicao": "PR, RJ, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -8761,7 +8536,6 @@ const PLANTAS = [
       "Andropogon tener var. pilosus Hack.",
       "Andropogon tener var. typicus Hack."
     ],
-    "distribuicao": "AM, BA, DF, ES, GO, MG, MS, MT, PR, RJ, RR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -8785,7 +8559,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "M.T.Strong",
-    "distribuicao": "SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -8811,7 +8584,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Poir.",
-    "distribuicao": "AC, AL, AM, AP, BA, CE, DF, ES, GO, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RR, RS, SC, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -8844,7 +8616,6 @@ const PLANTAS = [
       "Scleria lindleyana C.B.Clarke",
       "Carex hirtella (Sw.) J.F.Gmel."
     ],
-    "distribuicao": "AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -8875,7 +8646,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "Hieron.",
-    "distribuicao": "BA, ES, GO, MG, MS, MT, PE, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola"
   },
@@ -8900,7 +8670,6 @@ const PLANTAS = [
       "Senecio rhodaster Baker",
       "Senecio sagittifolius Baker"
     ],
-    "distribuicao": "PR, RJ, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -8932,7 +8701,6 @@ const PLANTAS = [
     "sinonimos": [
       "Senecio armoraciifolius Burch. ex Baker"
     ],
-    "distribuicao": "ES, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Aquática, Terrícola",
     "indicadoraEstagio": "Espécie indicadora da vegetação primária e dos estágios médio e avançado de regeneração."
@@ -8953,7 +8721,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Matzenb.",
-    "distribuicao": "RS",
     "formaVida": "Subarbusto",
     "substrato": "Aquática, Terrícola",
     "identificacao": "",
@@ -8985,7 +8752,6 @@ const PLANTAS = [
       "Chaptalia denticulata Spreng. ex Baker",
       "Senecio armoracifolius Burch."
     ],
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Aquática, Terrícola",
     "identificacao": "",
@@ -9008,7 +8774,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Cabrera",
-    "distribuicao": "RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -9054,7 +8819,6 @@ const PLANTAS = [
       "Gesnera tribracteata Otto & A. Dietr.",
       "Gesnera allagophylla  Mart."
     ],
-    "distribuicao": "DF, GO, MG, MS, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola",
     "indicadoraEstagio": "Espécie indicadora da vegetação primária e dos estágios médio e avançado de regeneração."
@@ -9084,7 +8848,6 @@ const PLANTAS = [
       "Rechsteineria canescens (Mart.) Kuntze subsp. canescens",
       "Gesnera canescens  Mart."
     ],
-    "distribuicao": "PR, SP",
     "formaVida": "Erva",
     "substrato": "Rupícola",
     "identificacao": "",
@@ -9154,7 +8917,6 @@ const PLANTAS = [
       "Marica palmifolia (L.) Ker Gawl.",
       "Sisyrinchium giganteum Ten."
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "indicadoraEstagio": "Espécie indicadora da vegetação primária e dos estágios médio e avançado de regeneração."
@@ -9183,7 +8945,6 @@ const PLANTAS = [
     "sinonimos": [
       "Bermudiana vaginata (Spreng.) Kuntze"
     ],
-    "distribuicao": "BA, MG, MS, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "indicadoraEstagio": "Espécie indicadora da vegetação primária e dos estágios médio e avançado de regeneração."
@@ -9244,7 +9005,6 @@ const PLANTAS = [
       "Andropogon nutans var. avenaceus (Michx.) Hack.",
       "Andropogon francavillanus E.Fourn."
     ],
-    "distribuicao": "AM, BA, GO, MG, MS, MT, PA, PR, RR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -9290,7 +9050,6 @@ const PLANTAS = [
       "Sphagnum heterophyllum Warnst.",
       "Sphagnum negrescens Warnst."
     ],
-    "distribuicao": "AM, AP, BA, CE, DF, ES, MG, MS, MT, PA, PB, PE, PR, RJ, RO, RR, RS, SC, SE, SP",
     "formaVida": "Coxim, Folhosa, Tufo",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -9320,7 +9079,6 @@ const PLANTAS = [
       "Sphagnum recurvum var. amblyphyllum (Russ.) Warnst.",
       "Sphagnum subpulchricoma Müll. Hal."
     ],
-    "distribuicao": "BA, ES, MG, MT, PR, RJ, RS, SC, SP",
     "formaVida": "Folhosa, Tapete, Tufo",
     "substrato": "Rupícola, Terrícola",
     "identificacao": "",
@@ -9372,7 +9130,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Cham. & Schltdl.",
-    "distribuicao": "ES, MS, MT, PR, RJ, RS, SC",
     "formaVida": "Erva",
     "substrato": "Aquática, Terrícola",
     "identificacao": "",
@@ -9419,7 +9176,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Sch.Bip. ex Baker",
-    "distribuicao": "PR",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -9463,7 +9219,6 @@ const PLANTAS = [
       "Syngonanthus caulescens var. bellohorizontinus Silveira",
       "Syngonanthus glandulosus var. epapillosus Moldenke"
     ],
-    "distribuicao": "AC, AM, AP, BA, DF, GO, MA, MG, MS, MT, PA, PE, PR, RJ, RO, RR, RS, SC, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -9518,7 +9273,6 @@ const PLANTAS = [
       "Tephrosia rufescens Benth.",
       "Tephrosia adunca var. rufescens (Benth.) Hassl."
     ],
-    "distribuicao": "AM, BA, DF, GO, MA, MG, MS, MT, PA, PI, PR, RJ, RR, RS, SC, SP",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -9611,7 +9365,6 @@ const PLANTAS = [
       "Anoplophytum rollissonii É.Morren ex C.Morren",
       "Anoplophytum incanum É.Morren ex C.Morren"
     ],
-    "distribuicao": "AL, BA, CE, ES, GO, MG, PB, PE, PI, PR, RJ, RN, RS, SC, SE, SP",
     "formaVida": "Erva",
     "substrato": "Epífita, Rupícola",
     "identificacao": "",
@@ -9640,7 +9393,6 @@ const PLANTAS = [
     "sinonimos": [
       "Tillandsia lorentzii Andrews"
     ],
-    "distribuicao": "BA, DF, GO, MS, PR, RS",
     "formaVida": "Erva",
     "substrato": "Epífita, Rupícola",
     "identificacao": "",
@@ -9705,7 +9457,6 @@ const PLANTAS = [
       "Tillandsia soratensis Baker",
       "Tillandsia streptocarpa var. peruviana Ule"
     ],
-    "distribuicao": "AL, AM, BA, CE, DF, GO, MG, MS, MT, PA, PB, PE, PI, PR, RN, RS, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Epífita, Rupícola",
     "identificacao": "",
@@ -9734,7 +9485,6 @@ const PLANTAS = [
       "Anoplophytum strictum (Sol.) Beer",
       "Tillandsia stricta var. disticha L.B.Sm."
     ],
-    "distribuicao": "AL, BA, ES, MG, PE, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Epífita, Rupícola",
     "identificacao": "",
@@ -9795,7 +9545,6 @@ const PLANTAS = [
       "Tillandsia firmula Mez",
       "Tillandsia pulchra var. amoenum (É.Morren) Baker"
     ],
-    "distribuicao": "AL, BA, CE, DF, ES, GO, MG, MS, MT, PB, PE, PR, RJ, RS, SC, SE, SP",
     "formaVida": "Erva",
     "substrato": "Epífita, Rupícola",
     "identificacao": "",
@@ -9864,7 +9613,6 @@ const PLANTAS = [
       "Trembleya parviflora var. martii Cogn.",
       "Trembleya parviflora var. heterophylla Cogn."
     ],
-    "distribuicao": "BA, DF, ES, GO, MG, PR, RJ, SP",
     "formaVida": "Arbusto, Árvore",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -9899,7 +9647,6 @@ const PLANTAS = [
       "Trichocline catharinensis var. discolor Cabrera",
       "Trichocline catharinensis Cabrera var. catharinensis"
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "raraEndemica": true,
@@ -9927,7 +9674,6 @@ const PLANTAS = [
     "sinonimos": [
       "Trichocline foliosa Hook. & Arn."
     ],
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -9954,7 +9700,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "Burkart",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "status": "LC",
@@ -10184,7 +9929,6 @@ const PLANTAS = [
       "Viola tenuis W.Becker",
       "Viola tenuis var. geralensis W.Becker"
     ],
-    "distribuicao": "ES, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "identificacao": "",
@@ -10210,7 +9954,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Gaudich.",
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Epífita, Rupícola, Terrícola",
     "identificacao": "",
@@ -10243,7 +9986,6 @@ const PLANTAS = [
       "Alstroemeria regnelliana Kraenzl.",
       "Alstroemeria igarapavica Ravenna"
     ],
-    "distribuicao": "ES, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -10264,7 +10006,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "Ravenna",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola"
   },
@@ -10285,17 +10026,16 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "H.Wolff",
-    "distribuicao": "PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
   {
     "id": 365,
-    "familia": "APIACEAE",
-    "nome": "Centella asiatica",
+    "familia": "ARALIACEAE",
+    "nome": "Hydrocotyle exigua",
     "nomePopular": "",
     "tipo": "Angiosperma",
-    "status": "EXO",
+    "status": "DD",
     "raraEndemica": false,
     "cor": [],
     "estagio": [],
@@ -10305,20 +10045,10 @@ const PLANTAS = [
     "fotografia": "Ana Carolina Corrêa",
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
-    "autoridade": "(L.) Urb.",
-    "sinonimos": [
-      "Centella hirtella Nannf.",
-      "Hydrocotyle asiatica L.",
-      "Hydrocotyle inaequipes DC.",
-      "Centella biflora (Vell.) Nannf.",
-      "Centella dusenii Nannf.",
-      "Hydrocotyle biflora Vell",
-      "Hydrocotyle brasiliensis Scheidw. ex Otto & F. Dietr."
-    ],
-    "distribuicao": "AL, BA, CE, DF, ES, GO, MG, MS, PB, PE, PR, RJ, RN, RS, SC, SE, SP",
+    "autoridade": "",
     "formaVida": "Erva",
-    "substrato": "Terrícola",
-    "fonteStatus": "REFLORA"
+    "substrato": "",
+    "fonteStatus": "CNCFLORA"
   },
   {
     "id": 366,
@@ -10337,7 +10067,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "A.Rich.",
-    "distribuicao": "BA, MG, MS, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "fonteStatus": "CNCFLORA"
@@ -10360,7 +10089,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "A.A.Schneid. & Boldrini",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -10407,7 +10135,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "G.M.Barroso ex G.Heiden",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Rupícola, Terrícola"
   },
@@ -10432,7 +10159,6 @@ const PLANTAS = [
       "Baccharis microptera Baker",
       "Molina microcephala Less."
     ],
-    "distribuicao": "BA, MG, PR, RS, SC, SP",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -10458,7 +10184,6 @@ const PLANTAS = [
       "Baccharis anabelae (Deble) G.Heiden",
       "Lanugothamnus phylicifolius (DC.) Deble"
     ],
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -10530,7 +10255,6 @@ const PLANTAS = [
       "Gnaphalium coarctatum Willd.",
       "Gamochaeta coarctata (Willd.) Kerguélen"
     ],
-    "distribuicao": "AL, BA, DF, ES, GO, MG, MS, PB, PE, PR, RJ, RS, SC, SE, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -10568,7 +10292,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "Baker",
-    "distribuicao": "MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -10593,7 +10316,6 @@ const PLANTAS = [
     "sinonimos": [
       "Senecio conizaefolius Baker"
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -10614,7 +10336,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "Baker",
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -10635,7 +10356,6 @@ const PLANTAS = [
     "localFotografia": "",
     "descricao": "",
     "autoridade": "Less.",
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Subarbusto",
     "substrato": "Aquática, Terrícola"
   },
@@ -10662,7 +10382,6 @@ const PLANTAS = [
       "Blechnum bradei Markgr.",
       "Blechnum exiguum Dutra"
     ],
-    "distribuicao": "AM, BA, DF, ES, GO, MG, MT, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -10691,7 +10410,6 @@ const PLANTAS = [
       "Dortmanna camporum (Pohl) Kuntze",
       "Lobelia camporum f. angustifolia E.Wimm."
     ],
-    "distribuicao": "BA, CE, DF, ES, GO, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Aquática, Terrícola"
   },
@@ -10713,7 +10431,6 @@ const PLANTAS = [
     "localFotografia": "",
     "descricao": "",
     "autoridade": "C.E.Carneiro & Furlan",
-    "distribuicao": "RS",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -10758,7 +10475,6 @@ const PLANTAS = [
       "Oncostylis kunthiana Nees",
       "Bulbostylis junciformis var. congesta (Schrad. ex Schult.) Steyerm."
     ],
-    "distribuicao": "AM, BA, DF, GO, MG, PB, PE, PI, PR, RO, RR, RS, SC, SP, TO",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola"
   },
@@ -10784,7 +10500,6 @@ const PLANTAS = [
       "Carex albolutescens var. meridionalis Kük.",
       "Carex longii subsp. meridionalis (Kük.) Luceño & M. Alves"
     ],
-    "distribuicao": "MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -10862,7 +10577,6 @@ const PLANTAS = [
       "Cyperus laetus var. parciflorus Kük.",
       "Cyperus laetus var. cephalanthus (Torr. & Hook.) Kük."
     ],
-    "distribuicao": "BA, DF, ES, GO, MG, MS, MT, PB, PE, PI, PR, RJ, RS, SC, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -10886,7 +10600,6 @@ const PLANTAS = [
     "sinonimos": [
       "Kyllinga sesquiflora Torr."
     ],
-    "distribuicao": "AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -10907,7 +10620,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "Boeckler",
-    "distribuicao": "PR, RJ, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -10950,7 +10662,6 @@ const PLANTAS = [
     "sinonimos": [
       "Paepalanthus brevipedunculatus Moldenke"
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "fonteStatus": "RS"
@@ -10973,7 +10684,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "Burkart ex M.Pinheiro & Miotto",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -10994,7 +10704,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "A.St.-Hil.",
-    "distribuicao": "PR, RJ, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11015,7 +10724,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "Vog.Ely, Boldrini & Bordignon",
-    "distribuicao": "RS, SC",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -11041,7 +10749,6 @@ const PLANTAS = [
       "Roterbe campestris Klatt",
       "Calydorea campestris var. longicaulis Baker"
     ],
-    "distribuicao": "MG, PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11065,7 +10772,6 @@ const PLANTAS = [
     "sinonimos": [
       "Sisyrinchium deflexum R.C.Foster"
     ],
-    "distribuicao": "MG, PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11086,7 +10792,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "Ravenna",
-    "distribuicao": "MG, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11107,7 +10812,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "Ravenna",
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11150,7 +10854,6 @@ const PLANTAS = [
       "Hedeoma glaziovii Briq.",
       "Hedyosmos galioides (Benth.) Kuntze"
     ],
-    "distribuicao": "GO, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -11175,7 +10878,6 @@ const PLANTAS = [
       "Keithia gracilis Benth.",
       "Hedeoma gracilis (Benth.) Briq."
     ],
-    "distribuicao": "PR, SC",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -11203,7 +10905,6 @@ const PLANTAS = [
       "Salvia procurrens var. unicolor Kuntze",
       "Salvia hederacea Larrañaga"
     ],
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -11228,7 +10929,6 @@ const PLANTAS = [
       "Utricularia ternata Sylvén",
       "Utricularia ostenii Hicken"
     ],
-    "distribuicao": "MG, PR, RJ, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "fonteStatus": "MMA"
@@ -11274,7 +10974,6 @@ const PLANTAS = [
       "Cuphea carunculata Koehne",
       "Cuphea urbaniana var. bornmuelleri Koehne ex Bornm."
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -11298,7 +10997,6 @@ const PLANTAS = [
     "sinonimos": [
       "Sida macrodon A.DC."
     ],
-    "distribuicao": "DF, MG, PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11325,7 +11023,6 @@ const PLANTAS = [
       "Lasiandra gracilis (Bonpl.) Naudin",
       "Pleroma gracile (Bonpl.) A.Gray"
     ],
-    "distribuicao": "DF, GO, MG, MS, MT, PR, RJ, RS, SC, SP",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -11349,7 +11046,6 @@ const PLANTAS = [
     "sinonimos": [
       "Tibouchina urbanii Cogn."
     ],
-    "distribuicao": "MG, RJ",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -11376,7 +11072,6 @@ const PLANTAS = [
       "Rhynchanthera humilis Cogn.",
       "Rhynchanthera reitzii Brade"
     ],
-    "distribuicao": "MG, PR, RS, SC, SP",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -11409,7 +11104,6 @@ const PLANTAS = [
       "Habenaria nana Schltr.",
       "Habenaria demerarensis Rchb.f. ex M.R.Schomb."
     ],
-    "distribuicao": "BA, DF, ES, GO, MG, PR, RJ, RR, RS, SC, SE, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11452,7 +11146,6 @@ const PLANTAS = [
       "Passiflora selloi Dehnh.",
       "Granadilla caerulea Medik."
     ],
-    "distribuicao": "MG, PR, RJ, RS, SC, SP",
     "formaVida": "Liana/volúvel/trepadeira",
     "substrato": "Terrícola"
   },
@@ -11478,7 +11171,6 @@ const PLANTAS = [
       "Plantago coriacea Cham. & Schltdl.",
       "Plantago obtusata Decne."
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11499,7 +11191,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "Hassemer & R.Trevis.",
-    "distribuicao": "SC",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola"
   },
@@ -11524,7 +11215,6 @@ const PLANTAS = [
       "Saccharum ternatum Spreng.",
       "Andropogon ternatus subsp. genuinus Hack."
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11545,7 +11235,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "(Mikan ex Trin.) Parodi",
-    "distribuicao": "BA, GO, MG, MS, MT, PE, PR, RJ, RS, SC, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11569,7 +11258,6 @@ const PLANTAS = [
     "sinonimos": [
       "Panicum sabulorum Lam."
     ],
-    "distribuicao": "AM, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11593,7 +11281,6 @@ const PLANTAS = [
     "sinonimos": [
       "Panicum phaeothrix Trin."
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11614,7 +11301,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "Ard.",
-    "distribuicao": "PR, RJ, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11638,7 +11324,6 @@ const PLANTAS = [
     "sinonimos": [
       "Stipa megapotamia Spreng. ex Trin."
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11659,7 +11344,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "Michx.",
-    "distribuicao": "BA, DF, ES, GO, MA, MG, MS, MT, PA, PE, PR, RJ, RR, RS, SC, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11680,7 +11364,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "Nees",
-    "distribuicao": "BA, DF, GO, MA, MG, MS, MT, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11701,7 +11384,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "(Spreng.) Parodi",
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11731,7 +11413,6 @@ const PLANTAS = [
       "Sorghastrum nutans subsp. pellitum (Hack.) Burkart",
       "Andropogon saccharoides var. polytrichus Griseb."
     ],
-    "distribuicao": "MG, MS, PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11789,7 +11470,6 @@ const PLANTAS = [
       "Galium rupestre (Gardner) Walp.",
       "Relbunium relbun (Cham. & Schltdl.) Herter"
     ],
-    "distribuicao": "BA, ES, GO, MG, MS, MT, PA, PB, PE, PR, RJ, RN, RS, SC, SP",
     "formaVida": "Erva, Liana/volúvel/trepadeira",
     "substrato": "Terrícola"
   },
@@ -11813,7 +11493,6 @@ const PLANTAS = [
     "sinonimos": [
       "Relbunium catarinense Ehrend."
     ],
-    "distribuicao": "SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "fonteStatus": "CONSEMA"
@@ -11851,7 +11530,6 @@ const PLANTAS = [
       "Richardia adscendens (DC.) Steud.",
       "Richardia sericea Walp."
     ],
-    "distribuicao": "AL, BA, CE, DF, ES, GO, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RS, SC, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11875,7 +11553,6 @@ const PLANTAS = [
     "sinonimos": [
       "Verbena catharinae Moldenke"
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11902,7 +11579,6 @@ const PLANTAS = [
       "Verbena lobata var. sessilis Moldenke",
       "Verbena campestris Moldenke"
     ],
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "fonteStatus": "RS"
@@ -11927,7 +11603,6 @@ const PLANTAS = [
     "sinonimos": [
       "Verbena incompta P.W.Michael"
     ],
-    "distribuicao": "MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11949,7 +11624,6 @@ const PLANTAS = [
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
     "descricao": "",
     "autoridade": "E.D.Lozano & Wand.",
-    "distribuicao": "SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -11972,7 +11646,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Kraenzl.",
     "sinonimos": [],
-    "distribuicao": "PR, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "fonteStatus": "MMA"
@@ -11999,7 +11672,6 @@ const PLANTAS = [
       "Amaryllis santacatarina Traub",
       "Hippeastrum pyrophilum R E Bastian"
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Aquática, Terrícola",
     "fonteStatus": "MMA"
@@ -12023,7 +11695,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Ravenna",
     "sinonimos": [],
-    "distribuicao": "SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -12048,7 +11719,6 @@ const PLANTAS = [
     "sinonimos": [
       "Nothoscordum stenandrum Ravenna"
     ],
-    "distribuicao": "",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -12071,7 +11741,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Ravenna",
     "sinonimos": [],
-    "distribuicao": "PR",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -12094,7 +11763,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Ravenna",
     "sinonimos": [],
-    "distribuicao": "SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -12119,7 +11787,6 @@ const PLANTAS = [
     "sinonimos": [
       "Nothoscordum gaudichaudianum Kunth"
     ],
-    "distribuicao": "",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -12144,7 +11811,6 @@ const PLANTAS = [
     "sinonimos": [
       "Nothoscordum exile Ravenna"
     ],
-    "distribuicao": "",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -12169,7 +11835,6 @@ const PLANTAS = [
     "sinonimos": [
       "Nothoscordum curvipes Ravenna"
     ],
-    "distribuicao": "PR",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -12194,7 +11859,6 @@ const PLANTAS = [
     "sinonimos": [
       "Nothoscordum ibiramense Ravenna"
     ],
-    "distribuicao": "PR",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -12219,7 +11883,6 @@ const PLANTAS = [
     "sinonimos": [
       "Nothoscordum uruguaianum Ravenna"
     ],
-    "distribuicao": "",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -12242,7 +11905,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Ravenna",
     "sinonimos": [],
-    "distribuicao": "PR",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -12265,7 +11927,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Ravenna",
     "sinonimos": [],
-    "distribuicao": "PR",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -12290,7 +11951,6 @@ const PLANTAS = [
     "sinonimos": [
       "Nothoscordum cambarense Ravenna"
     ],
-    "distribuicao": "PR",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -12313,7 +11973,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Ravenna",
     "sinonimos": [],
-    "distribuicao": "PR",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -12338,7 +11997,6 @@ const PLANTAS = [
     "sinonimos": [
       "Nothoscordum leptogynum Ravenna"
     ],
-    "distribuicao": "RS",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -12361,7 +12019,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Ravenna",
     "sinonimos": [],
-    "distribuicao": "SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -12384,7 +12041,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Ravenna",
     "sinonimos": [],
-    "distribuicao": "PR",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola",
     "fonteStatus": "MMA"
@@ -12408,7 +12064,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Engl.",
     "sinonimos": [],
-    "distribuicao": "",
     "formaVida": "",
     "substrato": ""
   },
@@ -12431,7 +12086,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Mathias & Constance",
     "sinonimos": [],
-    "distribuicao": "PR, SC",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola",
     "fonteStatus": "MMA"
@@ -12455,7 +12109,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "A.W.Hill",
     "sinonimos": [],
-    "distribuicao": "PR, SC",
     "formaVida": "Erva",
     "substrato": "Aquática"
   },
@@ -12478,7 +12131,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "E.Fourn.",
     "sinonimos": [],
-    "distribuicao": "RS",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -12501,7 +12153,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Fontella",
     "sinonimos": [],
-    "distribuicao": "SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "fonteStatus": "CONSEMA"
@@ -12525,7 +12176,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Deble",
     "sinonimos": [],
-    "distribuicao": "RS",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -12550,7 +12200,6 @@ const PLANTAS = [
     "sinonimos": [
       "Eupatorium rosmarinifolium Sch. Bip. ex Baker"
     ],
-    "distribuicao": "PR, RS",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "fonteStatus": "MMA"
@@ -12576,7 +12225,6 @@ const PLANTAS = [
     "sinonimos": [
       "Lanugothamnus chionolaenoides (D.B.Falkenb. & Deble) Deble"
     ],
-    "distribuicao": "SC",
     "formaVida": "Subarbusto",
     "substrato": "Rupícola"
   },
@@ -12601,7 +12249,6 @@ const PLANTAS = [
     "sinonimos": [
       "Baccharis weirii Baker"
     ],
-    "distribuicao": "",
     "formaVida": "",
     "substrato": ""
   },
@@ -12627,7 +12274,6 @@ const PLANTAS = [
       "Baccharis multipaniculata A.S.Oliveira & Deble",
       "Lanugothamnus scabrifolius (G.Heiden) Deble"
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -12650,7 +12296,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "A.A.Schneid. & G.Heiden",
     "sinonimos": [],
-    "distribuicao": "SC",
     "formaVida": "Subarbusto",
     "substrato": "Rupícola"
   },
@@ -12675,7 +12320,6 @@ const PLANTAS = [
     "sinonimos": [
       "Baccharis pentziifolia var. minor G.M.Barroso"
     ],
-    "distribuicao": "PR, SC",
     "formaVida": "Subarbusto",
     "substrato": "Rupícola, Terrícola"
   },
@@ -12698,7 +12342,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Malag.",
     "sinonimos": [],
-    "distribuicao": "RS, SC, SP",
     "formaVida": "Arbusto",
     "substrato": "Aquática, Terrícola"
   },
@@ -12725,7 +12368,6 @@ const PLANTAS = [
       "Heterothalamulopsis wagenitzii (F.H.Hellw.) Deble et al.",
       "Heterothalamus glomeratus G.M.Barroso"
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Rupícola"
   },
@@ -12750,7 +12392,6 @@ const PLANTAS = [
     "sinonimos": [
       "Eupatorium ramboi Cabrera"
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -12773,7 +12414,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Malme",
     "sinonimos": [],
-    "distribuicao": "PR, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "fonteStatus": "CONSEMA"
@@ -12797,7 +12437,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Dusén",
     "sinonimos": [],
-    "distribuicao": "PR",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -12822,7 +12461,6 @@ const PLANTAS = [
     "sinonimos": [
       "Radlkoferotoma ramboi (Cabrera) R.M.King & H.Rob."
     ],
-    "distribuicao": "",
     "formaVida": "",
     "substrato": ""
   },
@@ -12847,7 +12485,6 @@ const PLANTAS = [
     "sinonimos": [
       "Eupatorium kleinii Cabrera"
     ],
-    "distribuicao": "PR, SC, SP",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -12872,7 +12509,6 @@ const PLANTAS = [
     "sinonimos": [
       "Chromolaena gentianoides (B.L.Rob.) R.M.King & H.Rob."
     ],
-    "distribuicao": "",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -12897,7 +12533,6 @@ const PLANTAS = [
     "sinonimos": [
       "Eupatorium palmare Baker"
     ],
-    "distribuicao": "PR, SC, SP",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -12922,7 +12557,6 @@ const PLANTAS = [
     "sinonimos": [
       "Chromolaena elliptica (Hook. & Arn.) R.M.King & H.Rob."
     ],
-    "distribuicao": "",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -12945,7 +12579,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "H.Rob.",
     "sinonimos": [],
-    "distribuicao": "PR",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "fonteStatus": "MMA"
@@ -12969,7 +12602,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Cabrera",
     "sinonimos": [],
-    "distribuicao": "PR, SC",
     "formaVida": "Subarbusto",
     "substrato": "Rupícola, Terrícola",
     "fonteStatus": "CONSEMA"
@@ -12993,7 +12625,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "(Dusén) A.M.Teles",
     "sinonimos": [],
-    "distribuicao": "",
     "formaVida": "",
     "substrato": ""
   },
@@ -13018,7 +12649,6 @@ const PLANTAS = [
     "sinonimos": [
       "Eupatorium polycladum Dusén ex Malme"
     ],
-    "distribuicao": "MG, MT, PR",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Rupícola",
     "fonteStatus": "CNCFLORA"
@@ -13045,7 +12675,6 @@ const PLANTAS = [
       "Eupatorium agrigaudium Cabrera",
       "Heterocondylus pumilus (Gardner) R.M.King & H.Rob."
     ],
-    "distribuicao": "",
     "formaVida": "",
     "substrato": ""
   },
@@ -13068,7 +12697,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Malme",
     "sinonimos": [],
-    "distribuicao": "",
     "formaVida": "",
     "substrato": ""
   },
@@ -13093,7 +12721,6 @@ const PLANTAS = [
     "sinonimos": [
       "Hieracium commersonii Monnier"
     ],
-    "distribuicao": "",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -13116,7 +12743,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Sch.Bip.",
     "sinonimos": [],
-    "distribuicao": "",
     "formaVida": "",
     "substrato": ""
   },
@@ -13140,7 +12766,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Matzenb. & Sobral",
     "sinonimos": [],
-    "distribuicao": "RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Rupícola"
   },
@@ -13163,7 +12788,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Matzenb. & Sobral",
     "sinonimos": [],
-    "distribuicao": "SC",
     "formaVida": "Subarbusto",
     "substrato": "Rupícola",
     "fonteStatus": "MMA"
@@ -13187,7 +12811,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "H.Rob.",
     "sinonimos": [],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Arbusto",
     "substrato": "Terrícola"
   },
@@ -13210,7 +12833,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "(Cabrera) A.M.Teles & Sobral",
     "sinonimos": [],
-    "distribuicao": "",
     "formaVida": "",
     "substrato": ""
   },
@@ -13235,7 +12857,6 @@ const PLANTAS = [
     "sinonimos": [
       "Vernonia reitziana Cabrera"
     ],
-    "distribuicao": "PR, SC",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola",
     "fonteStatus": "MMA"
@@ -13259,7 +12880,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "R.M.King & H.Rob.",
     "sinonimos": [],
-    "distribuicao": "SC",
     "formaVida": "Arbusto, Árvore",
     "substrato": "Terrícola"
   },
@@ -13282,7 +12902,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "W.C.Holmes",
     "sinonimos": [],
-    "distribuicao": "PR",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -13307,7 +12926,6 @@ const PLANTAS = [
     "sinonimos": [
       "Eupatorium catharinense Cabrera"
     ],
-    "distribuicao": "SC",
     "formaVida": "Arbusto",
     "substrato": "Terrícola"
   },
@@ -13332,7 +12950,6 @@ const PLANTAS = [
     "sinonimos": [
       "Aster decumbens Baker"
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola"
   },
@@ -13357,7 +12974,6 @@ const PLANTAS = [
     "sinonimos": [
       "Trixis eryngioides Cabrera"
     ],
-    "distribuicao": "SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "fonteStatus": "MMA"
@@ -13381,7 +12997,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Matzenb.",
     "sinonimos": [],
-    "distribuicao": "RS",
     "formaVida": "Subarbusto",
     "substrato": "Aquática, Terrícola"
   },
@@ -13404,7 +13019,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Hook. & Arn.",
     "sinonimos": [],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "",
     "substrato": ""
   },
@@ -13427,7 +13041,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "(Malme) A.J.Veja & Dematt.",
     "sinonimos": [],
-    "distribuicao": "",
     "formaVida": "",
     "substrato": ""
   },
@@ -13452,7 +13065,6 @@ const PLANTAS = [
     "sinonimos": [
       "Vernonia rigiophylla Kuntze"
     ],
-    "distribuicao": "PR",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -13475,7 +13087,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Ekman ex Malme",
     "sinonimos": [],
-    "distribuicao": "",
     "formaVida": "",
     "substrato": ""
   },
@@ -13500,7 +13111,6 @@ const PLANTAS = [
     "sinonimos": [
       "Aldama meridionalis (Magenta) E.E.Schill. & Panero"
     ],
-    "distribuicao": "",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -13527,7 +13137,6 @@ const PLANTAS = [
       "Wedelia paranensis (Malme) B.L.Turner",
       "Aspilia paranensis Malme"
     ],
-    "distribuicao": "",
     "formaVida": "Arbusto, Erva",
     "substrato": "Terrícola",
     "fonteStatus": "MMA"
@@ -13551,7 +13160,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "(H.Rob. & A.J.Moore) A.A.Sáenz",
     "sinonimos": [],
-    "distribuicao": "",
     "formaVida": "",
     "substrato": ""
   },
@@ -13576,7 +13184,6 @@ const PLANTAS = [
     "sinonimos": [
       "Dyckia tuberosa (Vell.) Beer"
     ],
-    "distribuicao": "",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola"
   },
@@ -13599,7 +13206,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "L.B.Sm.",
     "sinonimos": [],
-    "distribuicao": "PR",
     "formaVida": "Erva, Suculenta",
     "substrato": "Rupícola, Terrícola"
   },
@@ -13625,7 +13231,6 @@ const PLANTAS = [
       "Pourretia frigida (Hook.f.) Linden",
       "Dyckia regalis Linden & É.Morren ex Baker"
     ],
-    "distribuicao": "PR",
     "formaVida": "Erva, Suculenta",
     "substrato": "Rupícola"
   },
@@ -13648,7 +13253,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Reitz",
     "sinonimos": [],
-    "distribuicao": "SC",
     "formaVida": "Erva, Suculenta",
     "substrato": "Rupícola",
     "fonteStatus": "CONSEMA"
@@ -13673,7 +13277,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "L.B.Sm.",
     "sinonimos": [],
-    "distribuicao": "RS",
     "formaVida": "Erva, Suculenta",
     "substrato": "Rupícola"
   },
@@ -13698,7 +13301,6 @@ const PLANTAS = [
     "sinonimos": [
       "Dyckia tuberosa (Vell.) Beer"
     ],
-    "distribuicao": "",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -13722,7 +13324,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Buining & Brederoo",
     "sinonimos": [],
-    "distribuicao": "RS",
     "formaVida": "Erva, Suculenta",
     "substrato": "Rupícola"
   },
@@ -13753,7 +13354,6 @@ const PLANTAS = [
       "Notocactus villa-velhensis var. carambeiensis (Buining & Brederoo) N.Gerloff",
       "Peronocactus carambeiensis (Buining & Brederoo) Doweld"
     ],
-    "distribuicao": "PR",
     "formaVida": "Erva, Suculenta",
     "substrato": "Rupícola"
   },
@@ -13784,7 +13384,6 @@ const PLANTAS = [
       "Malacocarpus graessneri (K.Schum.) Britton & Rose",
       "Notocactus graessneri (K.Schum.) A.Berger"
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Erva, Suculenta",
     "substrato": "Rupícola"
   },
@@ -13807,7 +13406,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "(Haage ex Rümpler) F.H.Brandt",
     "sinonimos": [],
-    "distribuicao": "",
     "formaVida": "",
     "substrato": ""
   },
@@ -13835,7 +13433,6 @@ const PLANTAS = [
       "Brasiliparodia rechensis (Buining) F.Ritter",
       "Brasilicactus rechensis (Buining) Doweld"
     ],
-    "distribuicao": "RS",
     "formaVida": "Erva, Suculenta",
     "substrato": "Rupícola"
   },
@@ -13860,7 +13457,6 @@ const PLANTAS = [
     "sinonimos": [
       "Lobelia camporum Pohl"
     ],
-    "distribuicao": "",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -13883,7 +13479,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "E.Wimm.",
     "sinonimos": [],
-    "distribuicao": "SC",
     "formaVida": "Desconhecida",
     "substrato": "Desconhecido"
   },
@@ -13908,7 +13503,6 @@ const PLANTAS = [
     "sinonimos": [
       "Valeriana bornmuelleri Briquet"
     ],
-    "distribuicao": "RS",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -13933,7 +13527,6 @@ const PLANTAS = [
     "sinonimos": [
       "Valerianopsis chamaedryfolia (Cham. & Schltdl.) C.A.Müll."
     ],
-    "distribuicao": "RS",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -13958,7 +13551,6 @@ const PLANTAS = [
     "sinonimos": [
       "Valerianopsis eichleriana C.A.Müll."
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -13982,7 +13574,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "F.G.Mey.",
     "sinonimos": [],
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -14005,7 +13596,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Graebn.",
     "sinonimos": [],
-    "distribuicao": "",
     "formaVida": "",
     "substrato": ""
   },
@@ -14028,7 +13618,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Gerry Moore, Guagl. & Zartman",
     "sinonimos": [],
-    "distribuicao": "SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -14051,7 +13640,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "W.W.Thomas",
     "sinonimos": [],
-    "distribuicao": "SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -14074,7 +13662,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Sleumer",
     "sinonimos": [],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -14099,7 +13686,6 @@ const PLANTAS = [
     "sinonimos": [
       "Gaylussacia corvensis R.R.Silva & Cervi"
     ],
-    "distribuicao": "SC",
     "formaVida": "Subarbusto",
     "substrato": "Rupícola",
     "fonteStatus": "CONSEMA"
@@ -14125,7 +13711,6 @@ const PLANTAS = [
     "sinonimos": [
       "Eriocaulon magnificum Ruhland var. magnificum"
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Aquática",
     "fonteStatus": "RS"
@@ -14151,7 +13736,6 @@ const PLANTAS = [
     "sinonimos": [
       "Eriocaulon radiosum (Ruhland) A.L.R.Oliveira"
     ],
-    "distribuicao": "",
     "formaVida": "Erva",
     "substrato": "Aquática",
     "fonteStatus": "CONSEMA"
@@ -14178,7 +13762,6 @@ const PLANTAS = [
       "Eriocaulon radiosum (Ruhland) A.L.R.Oliveira",
       "Eriocaulon itapevense Alff & Stützel"
     ],
-    "distribuicao": "SC",
     "formaVida": "Erva",
     "substrato": "Aquática",
     "fonteStatus": "CONSEMA"
@@ -14204,7 +13787,6 @@ const PLANTAS = [
     "sinonimos": [
       "Paepalanthus albo-vaginatus Silveira"
     ],
-    "distribuicao": "PR, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -14229,7 +13811,6 @@ const PLANTAS = [
     "sinonimos": [
       "Paepalanthus albo-vaginatus var. albobracteatus Tissot-Sq."
     ],
-    "distribuicao": "PR, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -14254,7 +13835,6 @@ const PLANTAS = [
     "sinonimos": [
       "Paepalanthus albo-vaginatus var. fuscobracteatus Tissot-Sq."
     ],
-    "distribuicao": "PR, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -14279,7 +13859,6 @@ const PLANTAS = [
     "sinonimos": [
       "Paepalanthus kleinii (Moldenke & L.B.Sm.) Trovó"
     ],
-    "distribuicao": "",
     "formaVida": "",
     "substrato": ""
   },
@@ -14302,7 +13881,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Moldenke",
     "sinonimos": [],
-    "distribuicao": "PR, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -14327,7 +13905,6 @@ const PLANTAS = [
     "sinonimos": [
       "Syngonanthus caulescens (Poir.) Ruhland"
     ],
-    "distribuicao": "",
     "formaVida": "",
     "substrato": ""
   },
@@ -14350,7 +13927,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Sleumer",
     "sinonimos": [],
-    "distribuicao": "SC",
     "formaVida": "Arbusto",
     "substrato": "Terrícola"
   },
@@ -14373,7 +13949,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Allem & Waechter",
     "sinonimos": [],
-    "distribuicao": "RS",
     "formaVida": "Arbusto",
     "substrato": "Terrícola"
   },
@@ -14396,7 +13971,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Allem & Irgang",
     "sinonimos": [],
-    "distribuicao": "RS",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -14419,7 +13993,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Pax & K.Hoffm.",
     "sinonimos": [],
-    "distribuicao": "RS",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -14444,7 +14017,6 @@ const PLANTAS = [
     "sinonimos": [
       "Bernardia sellowii Müll.Arg."
     ],
-    "distribuicao": "",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -14469,7 +14041,6 @@ const PLANTAS = [
     "sinonimos": [
       "Bernardia sellowii Müll.Arg."
     ],
-    "distribuicao": "",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -14494,7 +14065,6 @@ const PLANTAS = [
     "sinonimos": [
       "Argythamnia foliosa Müll.Arg."
     ],
-    "distribuicao": "RS",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "fonteStatus": "MMA"
@@ -14522,7 +14092,6 @@ const PLANTAS = [
       "Argythamnia pilosistyla Allem & Irgang",
       "Argythamnia mollis Klotzsch ex. Baill."
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -14547,7 +14116,6 @@ const PLANTAS = [
     "sinonimos": [
       "Argythamnia phalacradenia J.W.Ingram"
     ],
-    "distribuicao": "SC",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -14570,7 +14138,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Allem",
     "sinonimos": [],
-    "distribuicao": "RS",
     "formaVida": "Arbusto",
     "substrato": "Terrícola"
   },
@@ -14593,7 +14160,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "L.B.Sm. & Downs",
     "sinonimos": [],
-    "distribuicao": "SC",
     "formaVida": "Arbusto",
     "substrato": "Terrícola"
   },
@@ -14616,7 +14182,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "L.B.Sm. & Downs",
     "sinonimos": [],
-    "distribuicao": "PR, SC",
     "formaVida": "Arbusto",
     "substrato": "Terrícola"
   },
@@ -14639,7 +14204,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Croizat",
     "sinonimos": [],
-    "distribuicao": "SC",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -14662,7 +14226,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Baill.",
     "sinonimos": [],
-    "distribuicao": "",
     "formaVida": "",
     "substrato": ""
   },
@@ -14688,7 +14251,6 @@ const PLANTAS = [
       "Croton helichrysoideus St.-Lég.",
       "Oxydectes helichrysum (Baill.) Kuntze"
     ],
-    "distribuicao": "RS",
     "formaVida": "Arbusto",
     "substrato": "Terrícola"
   },
@@ -14711,7 +14273,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "L.B.Sm. & Downs",
     "sinonimos": [],
-    "distribuicao": "PR, SC",
     "formaVida": "Arbusto",
     "substrato": "Terrícola"
   },
@@ -14734,7 +14295,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "L.B.Sm. & Downs",
     "sinonimos": [],
-    "distribuicao": "SC",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -14759,7 +14319,6 @@ const PLANTAS = [
     "sinonimos": [
       "Oxydectes leptophylla (Müll.Arg.) Kuntze"
     ],
-    "distribuicao": "SC",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -14785,7 +14344,6 @@ const PLANTAS = [
       "Croton pallidulus var. myrianthus (Müll.Arg.) L.B.Sm. & S.F.Sm.",
       "Oxydectes myriantha (Müll.Arg.) Kuntze"
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -14808,7 +14366,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "L.B.Sm. & Downs",
     "sinonimos": [],
-    "distribuicao": "SC",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -14831,7 +14388,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "L.B.Sm. & Downs",
     "sinonimos": [],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Arbusto, Erva, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -14854,7 +14410,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Allem",
     "sinonimos": [],
-    "distribuicao": "RS",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -14877,7 +14432,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Allem",
     "sinonimos": [],
-    "distribuicao": "RS",
     "formaVida": "Arbusto",
     "substrato": "Terrícola"
   },
@@ -14902,7 +14456,6 @@ const PLANTAS = [
     "sinonimos": [
       "Oxydectes thymelina (Baill.) Kuntze"
     ],
-    "distribuicao": "RS",
     "formaVida": "Arbusto",
     "substrato": "Terrícola"
   },
@@ -14925,7 +14478,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Vogel",
     "sinonimos": [],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -14948,7 +14500,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Burkart",
     "sinonimos": [],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "fonteStatus": "RS"
@@ -14972,7 +14523,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Miotto",
     "sinonimos": [],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -14995,7 +14545,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Benth.",
     "sinonimos": [],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -15019,7 +14568,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "A.M.G.Azevedo & Abruzzi de Oliveira",
     "sinonimos": [],
-    "distribuicao": "PR, RS",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -15042,7 +14590,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Barneby",
     "sinonimos": [],
-    "distribuicao": "PR",
     "formaVida": "Arbusto",
     "substrato": "Terrícola",
     "fonteStatus": "MMA"
@@ -15066,7 +14613,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Barneby",
     "sinonimos": [],
-    "distribuicao": "PR",
     "formaVida": "Arbusto",
     "substrato": "Terrícola"
   },
@@ -15089,7 +14635,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Barneby",
     "sinonimos": [],
-    "distribuicao": "PR",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -15112,7 +14657,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Benth.",
     "sinonimos": [],
-    "distribuicao": "RS, SC",
     "formaVida": "Arbusto",
     "substrato": "Terrícola"
   },
@@ -15135,7 +14679,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Benth.",
     "sinonimos": [],
-    "distribuicao": "RS",
     "formaVida": "Arbusto",
     "substrato": "Terrícola"
   },
@@ -15159,7 +14702,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Benth.",
     "sinonimos": [],
-    "distribuicao": "RS, SC",
     "formaVida": "Arbusto",
     "substrato": "Terrícola"
   },
@@ -15182,7 +14724,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Burkart",
     "sinonimos": [],
-    "distribuicao": "",
     "formaVida": "",
     "substrato": ""
   },
@@ -15205,7 +14746,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Barneby",
     "sinonimos": [],
-    "distribuicao": "PR",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -15230,7 +14770,6 @@ const PLANTAS = [
     "sinonimos": [
       "Mimosa niederleinii var. pseudolepidota Burkart"
     ],
-    "distribuicao": "SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "fonteStatus": "CONSEMA"
@@ -15254,7 +14793,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Barneby",
     "sinonimos": [],
-    "distribuicao": "PR, SC",
     "formaVida": "Arbusto",
     "substrato": "Terrícola"
   },
@@ -15277,7 +14815,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Barneby",
     "sinonimos": [],
-    "distribuicao": "PR",
     "formaVida": "Arbusto",
     "substrato": "Terrícola"
   },
@@ -15300,7 +14837,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "N.R.Bastos & Miotto",
     "sinonimos": [],
-    "distribuicao": "RS, SC",
     "formaVida": "Erva, Liana/volúvel/trepadeira",
     "substrato": "Terrícola"
   },
@@ -15323,7 +14859,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Burkart ex Vanni & D.B.Kurtz",
     "sinonimos": [],
-    "distribuicao": "PR",
     "formaVida": "Erva, Liana/volúvel/trepadeira",
     "substrato": "Terrícola"
   },
@@ -15347,7 +14882,6 @@ const PLANTAS = [
     "sinonimos": [
       "Gunnera brasiliensis Schindl."
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "fonteStatus": "CNCFLORA",
@@ -15371,7 +14905,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "(Gillies ex Hook. & Arn.) D.J.N. Hind & Flann",
     "sinonimos": [],
-    "distribuicao": "PR, RJ, RS, SC, SP",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -15400,7 +14933,6 @@ const PLANTAS = [
       "Echites coccineus Hook. & Arn.",
       "Dipladenia saponariae A.DC."
     ],
-    "distribuicao": "DF, MG, MS, MT, PR, RS, SC, SP",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola",
     "fonteStatus": "RS"
@@ -15432,7 +14964,6 @@ const PLANTAS = [
       "Perezia ochroleuca (Cass.) Less.",
       "Trixis brasiliensis var. sellowii (Less. ex DC.) Hassl."
     ],
-    "distribuicao": "MG, PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -15459,7 +14990,6 @@ const PLANTAS = [
       "Eragrostis polytricha var. hirsutior Döll",
       "Eragrostis fragilis Swallen"
     ],
-    "distribuicao": "AC, BA, DF, ES, GO, MG, MS, PB, PE, PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -15489,7 +15019,6 @@ const PLANTAS = [
       "Andropogon rostratus Trin.",
       "Andropogon megapotamicus Spreng."
     ],
-    "distribuicao": "BA, DF, GO, MG, MS, MT, PA, PR, RR, RS, SC, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -15511,7 +15040,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Less.",
     "sinonimos": [],
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "fonteStatus": "CNCFLORA"
@@ -15534,7 +15062,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Less.",
     "sinonimos": [],
-    "distribuicao": "MG, MS, PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -15558,7 +15085,6 @@ const PLANTAS = [
     "sinonimos": [
       "Eryngium eriophorum var. vegetius (Cham) Urb."
     ],
-    "distribuicao": "MS, PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Rupícola, Terrícola",
     "fonteStatus": "CNCFLORA"
@@ -15581,7 +15107,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Mart. ex Benth.",
     "sinonimos": [],
-    "distribuicao": "MS, MT, PR, RS, SC, SP",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -15603,7 +15128,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Arechav.",
     "sinonimos": [],
-    "distribuicao": "MG, MS, PR, RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -15627,7 +15151,6 @@ const PLANTAS = [
     "sinonimos": [
       "Vernonia flexuosa Sims"
     ],
-    "distribuicao": "MG, PR, RS, SC, SP",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -15651,7 +15174,6 @@ const PLANTAS = [
     "sinonimos": [
       "Galactia neesii var. australis Malme"
     ],
-    "distribuicao": "RS",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -15673,7 +15195,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "(Hassl.) C. P. Sm.",
     "sinonimos": [],
-    "distribuicao": "MG, PR, RS, SC, SP",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -15695,7 +15216,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Benth.",
     "sinonimos": [],
-    "distribuicao": "RS, SC",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -15717,7 +15237,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "(Kaulf.) Maxon",
     "sinonimos": [],
-    "distribuicao": "",
     "formaVida": "",
     "substrato": ""
   },
@@ -15739,7 +15258,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "(Pers.) Blake",
     "sinonimos": [],
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -15765,7 +15283,6 @@ const PLANTAS = [
       "Briza macrostachya (J. Presl) Steud.",
       "Briza subaristata Lam."
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -15787,7 +15304,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Swallen",
     "sinonimos": [],
-    "distribuicao": "DF, MS, PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -15809,7 +15325,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Flüggé",
     "sinonimos": [],
-    "distribuicao": "AC, AP, BA, DF, ES, GO, MG, MS, MT, PA, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -15834,7 +15349,6 @@ const PLANTAS = [
       "Stipa melanosperma var. erythrina Hack",
       "Stipa melanosperma J. Presl"
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -15863,7 +15377,6 @@ const PLANTAS = [
       "Erianthus saccharoides var. biaristatus Hack.",
       "Erianthus saccharoides subsp. biaristatus (Hack.) Hack."
     ],
-    "distribuicao": "GO, MG, MS, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -15887,7 +15400,6 @@ const PLANTAS = [
     "sinonimos": [
       "Arundo selloana Schult. & Schult. f."
     ],
-    "distribuicao": "DF, ES, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -15912,7 +15424,6 @@ const PLANTAS = [
       "Trixis hieronymi Archev.",
       "Trixis denticulata Dusén ex Malme"
     ],
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -15934,7 +15445,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "(Vahl.) Less.",
     "sinonimos": [],
-    "distribuicao": "",
     "formaVida": "Erva",
     "substrato": ""
   },
@@ -15976,7 +15486,6 @@ const PLANTAS = [
       "Schoenus cerasiformis Poir.",
       "Rhynchospora globosa (Kunth) Roem. & Schult. var. globosa"
     ],
-    "distribuicao": "AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -16009,7 +15518,6 @@ const PLANTAS = [
       "Tigridia coelestis Lehm.",
       "Tigridia azurea Hort."
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -16034,7 +15542,6 @@ const PLANTAS = [
       "Axonopus jesuiticus (A.A. Araujo) Valls",
       "Axonopus araujoi Valls ex Longhi-Wagner"
     ],
-    "distribuicao": "AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -16056,7 +15563,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Chase.",
     "sinonimos": [],
-    "distribuicao": "AM, CE, DF, ES, GO, MA, MG, MS, MT, PA, PE, PR, RJ, RS, SC, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -16080,7 +15586,6 @@ const PLANTAS = [
     "sinonimos": [
       "Eupatorium nummularium Hook. & Arn."
     ],
-    "distribuicao": "MG, PR, RJ, RS, SC",
     "formaVida": "Subarbusto",
     "substrato": "Terrícola"
   },
@@ -16104,7 +15609,6 @@ const PLANTAS = [
     "sinonimos": [
       "Cuphea varia Koehne ex Bacig."
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva",
     "substrato": "Terrícola",
     "fonteStatus": "MMA",
@@ -16128,7 +15632,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "Cham. & Schltdl.",
     "sinonimos": [],
-    "distribuicao": "PR, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -16157,7 +15660,6 @@ const PLANTAS = [
       "Platylepis leucocephala Nees",
       "Platylepis brasiliensis Kunth"
     ],
-    "distribuicao": "BA, DF, GO, MG, MS, MT, PR, RJ, RS, SC, SP, TO",
     "formaVida": "Erva",
     "substrato": "Aquática, Terrícola"
   },
@@ -16185,7 +15687,6 @@ const PLANTAS = [
       "Carex procera var. brasiliensis (A.St.-Hil.) Boott",
       "Carex brasiliensis f. robusta C.B.Clarke ex Kük."
     ],
-    "distribuicao": "ES, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -16209,7 +15710,6 @@ const PLANTAS = [
     "sinonimos": [
       "Amaryllis breviflora (Herb.) Traub & Uphof."
     ],
-    "distribuicao": "RS, SC",
     "formaVida": "Erva",
     "substrato": "Aquática, Terrícola",
     "fonteStatus": "MMA",
@@ -16236,7 +15736,6 @@ const PLANTAS = [
       "Siphocampylus verticillatus var. grandiflorens E.Wimm.",
       "Lobelia verticillata Cham."
     ],
-    "distribuicao": "PR, RS, SC",
     "formaVida": "Erva, Subarbusto",
     "substrato": "Terrícola",
     "fonteStatus": "CNCFLORA"
@@ -16262,7 +15761,6 @@ const PLANTAS = [
       "Jussiaea sericea var. villosissima Pohl",
       "Jussiaea sericea Cambess."
     ],
-    "distribuicao": "MG, MS, PR, RJ, RS, SC, SP",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -16284,7 +15782,6 @@ const PLANTAS = [
     "descricao": "",
     "autoridade": "(L.) Pol.",
     "sinonimos": [],
-    "distribuicao": "AC, AL, BA, CE, DF, ES, GO, MG, MS, MT, PA, PI, PR, RJ, RS, SC, SE, SP, TO",
     "formaVida": "Erva",
     "substrato": "Terrícola"
   },
@@ -16325,7 +15822,6 @@ const PLANTAS = [
       "Ethesia carnea (Lindl.) Raf.",
       "Jacobinia magnifica (Nees) Lindau"
     ],
-    "distribuicao": "BA, ES, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Arbusto, Subarbusto",
     "substrato": "Terrícola"
   },
@@ -16356,7 +15852,6 @@ const PLANTAS = [
       "Solanum convolvulus Sendtn.",
       "Solanum fultum Schrank ex Sendtn."
     ],
-    "distribuicao": "BA, ES, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Liana/volúvel/trepadeira",
     "substrato": "Terrícola"
   },
@@ -16380,7 +15875,6 @@ const PLANTAS = [
     "sinonimos": [
       "Quelusia regia Vell."
     ],
-    "distribuicao": "ES, MG, PR, RJ, RS, SC, SP",
     "formaVida": "Arbusto, Liana/volúvel/trepadeira",
     "substrato": "Terrícola",
     "fonteStatus": "RS",
@@ -16413,7 +15907,6 @@ const PLANTAS = [
       "Tillandsia crinita Willd. ex Beer",
       "Strepsia usneoides (L.) Nutt. ex Steud."
     ],
-    "distribuicao": "AC, AL, BA, CE, ES, GO, MA, MG, PA, PB, PE, PI, PR, RJ, RN, RS, SC, SE, SP",
     "formaVida": "Erva",
     "substrato": "Epífita",
     "fonteStatus": "CNCFLORA"
@@ -16443,7 +15936,6 @@ const PLANTAS = [
       "Sophronia militaris (Rchb.f.) Kuntze",
       "Sophronitis militaris Rchb.f."
     ],
-    "distribuicao": "ES, PR, RJ, SP",
     "formaVida": "Erva",
     "substrato": "Epífita, Rupícola",
     "fonteStatus": "CNCFLORA"
@@ -16461,7 +15953,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16479,7 +15970,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16497,7 +15987,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16515,7 +16004,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16533,7 +16021,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16551,7 +16038,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -16570,7 +16056,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16588,7 +16073,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16606,7 +16090,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16624,7 +16107,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16642,7 +16124,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16660,7 +16141,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16678,7 +16158,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16696,7 +16175,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16714,7 +16192,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16732,7 +16209,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16750,7 +16226,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16768,7 +16243,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16786,7 +16260,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16804,7 +16277,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16822,7 +16294,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16840,7 +16311,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16858,7 +16328,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16876,7 +16345,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16894,7 +16362,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16912,7 +16379,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16930,7 +16396,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16948,7 +16413,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -16967,7 +16431,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -16985,7 +16448,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17003,7 +16465,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17021,7 +16482,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17039,7 +16499,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17057,7 +16516,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17075,7 +16533,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17093,7 +16550,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17111,7 +16567,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -17130,7 +16585,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17148,7 +16602,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17166,7 +16619,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17184,7 +16636,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17202,7 +16653,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17220,7 +16670,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17238,7 +16687,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17256,7 +16704,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17274,7 +16721,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17292,7 +16738,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17310,7 +16755,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17328,7 +16772,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17346,7 +16789,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -17365,7 +16807,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17383,7 +16824,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17401,7 +16841,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17419,7 +16858,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17437,7 +16875,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17455,7 +16892,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17473,7 +16909,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17491,7 +16926,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17509,7 +16943,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17527,7 +16960,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -17546,7 +16978,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -17565,7 +16996,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17583,7 +17013,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17601,7 +17030,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17619,7 +17047,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17637,7 +17064,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17655,7 +17081,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17673,7 +17098,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17691,7 +17115,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17709,7 +17132,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17727,7 +17149,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17745,7 +17166,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17763,7 +17183,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17781,7 +17200,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17799,7 +17217,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17817,7 +17234,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17835,7 +17251,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17853,7 +17268,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17871,7 +17285,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17889,7 +17302,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17907,7 +17319,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17925,7 +17336,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17943,7 +17353,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -17962,7 +17371,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -17980,7 +17388,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -17999,7 +17406,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18017,7 +17423,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18035,7 +17440,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18053,7 +17457,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -18072,7 +17475,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -18091,7 +17493,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18109,7 +17510,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18127,7 +17527,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18145,7 +17544,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -18164,7 +17562,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18182,7 +17579,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18200,7 +17596,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -18219,7 +17614,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18237,7 +17631,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18255,7 +17648,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18273,7 +17665,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18291,7 +17682,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18309,7 +17699,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18327,7 +17716,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18345,7 +17733,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18363,7 +17750,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18381,7 +17767,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18399,7 +17784,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18417,7 +17801,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -18437,7 +17820,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -18456,7 +17838,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18474,7 +17855,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -18493,7 +17873,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -18512,7 +17891,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18530,7 +17908,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18548,7 +17925,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18566,7 +17942,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18584,7 +17959,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -18604,7 +17978,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -18623,7 +17996,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -18642,7 +18014,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18660,7 +18031,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18678,7 +18048,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Lindl.",
-    "distribuicao": "BA, DF, ES, GO, MG, PR, RJ, RR, RS, SC, SE, SP",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -18710,7 +18079,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -18729,7 +18097,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18747,7 +18114,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18765,7 +18131,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18783,7 +18148,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18801,7 +18165,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18819,7 +18182,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18837,7 +18199,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18855,7 +18216,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18873,7 +18233,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18891,7 +18250,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -18910,7 +18268,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18928,7 +18285,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18946,7 +18302,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18964,7 +18319,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -18982,7 +18336,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -19001,7 +18354,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -19020,7 +18372,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -19039,7 +18390,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19057,7 +18407,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19075,7 +18424,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19093,7 +18441,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19111,7 +18458,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19129,7 +18475,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19147,7 +18492,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19165,7 +18509,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19183,7 +18526,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19201,7 +18543,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19219,7 +18560,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19237,7 +18577,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19255,7 +18594,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -19274,7 +18612,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19292,7 +18629,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19310,7 +18646,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19328,7 +18663,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19346,7 +18680,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -19365,7 +18698,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19383,7 +18715,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -19402,7 +18733,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19420,7 +18750,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19438,7 +18767,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19456,7 +18784,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19474,7 +18801,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -19493,7 +18819,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19511,7 +18836,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -19530,7 +18854,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19548,7 +18871,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Lam.) Kuntze",
-    "distribuicao": "",
     "identificacao": "Sofia Casali",
     "fotografia": "Ana Carolina Corrêa",
     "localFotografia": "Parque Nacional de São Joaquim, Urubici, SC.",
@@ -19568,7 +18890,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19586,7 +18907,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19604,7 +18924,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19622,7 +18941,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19640,7 +18958,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -19659,7 +18976,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19677,7 +18993,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19695,7 +19010,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19713,7 +19027,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19731,7 +19044,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -19750,7 +19062,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19768,7 +19079,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19786,7 +19096,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19804,7 +19113,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19822,7 +19130,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19840,7 +19147,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19858,7 +19164,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19876,7 +19181,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Kunth",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19894,7 +19198,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Marchand",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19912,7 +19215,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Lam.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19930,7 +19232,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Cham.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -19949,7 +19250,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "A.St.-Hil.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -19967,7 +19267,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Malme",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -19986,7 +19285,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(DC.) E.E.Schill. & Panero",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20004,7 +19302,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Hook. & Arn.) R.M.King & H.Rob.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20022,7 +19319,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "A.A. Schneid. & R.Trevis.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20040,7 +19336,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(L.) R.M.King & H.Rob.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20058,7 +19353,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Hieron.) R.M.King & H.Rob.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20076,7 +19370,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Hook. & Arn.) R.M.King & H.Rob.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20094,7 +19387,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Kunth",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20112,7 +19404,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(DC.) R.M.King & H.Rob.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20130,7 +19421,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Hieron.) R.M.King & H.Rob.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20148,7 +19438,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Hook. & Arn.) D.J.N.Hind & G.L.Nesom",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20166,7 +19455,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(DC.) H.Rob.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20184,7 +19472,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Kuntze) H.Rob.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20202,7 +19489,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Less.) S.E.Freire",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20220,7 +19506,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Malme",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20238,7 +19523,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "D.Don",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20256,7 +19540,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "DC.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20274,7 +19557,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Lam.) Hilliard & B.L.Burtt",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20292,7 +19574,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Malme",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20310,7 +19591,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Mattf.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20328,7 +19608,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Baker",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20346,7 +19625,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Hieron.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20364,7 +19642,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Sch.Bip. ex Baker",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20382,7 +19659,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "DC.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20400,7 +19676,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Less.) H.Rob.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20418,7 +19693,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Cabrera) H.Rob.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20436,7 +19710,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Spreng.) H.Rob.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20454,7 +19727,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Vell.) H.Rob.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20472,7 +19744,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Less.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20490,7 +19761,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Cambess.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20508,7 +19778,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "juncoides",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20526,7 +19795,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Schrad.) Urb.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20544,7 +19812,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Boeckeler) C.B.Clarke",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20562,7 +19829,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Mackenz.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20580,7 +19846,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "L.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20598,7 +19863,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "R.Br.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20616,7 +19880,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Gale",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20634,7 +19897,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(L.) Britton",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20652,7 +19914,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Boeckeler",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20670,7 +19931,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Lindl. & Nees",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20688,7 +19948,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Maury ex Micheli",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -20707,7 +19966,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Kunth",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20725,7 +19983,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Kaulf.) Maxon",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20743,7 +20000,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "A.St.-Hil.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20761,7 +20017,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Link & Otto",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20779,7 +20034,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Müll.Arg.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20797,7 +20051,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Müll.Arg.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20815,7 +20068,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Lam.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20833,7 +20085,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Lam.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20851,7 +20102,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Spreng.) Vogel",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20869,7 +20119,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Schltdl.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20887,7 +20136,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Benth.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20905,7 +20153,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Benth.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20923,7 +20170,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Benth.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20941,7 +20187,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Micheli",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20959,7 +20204,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "DC.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20977,7 +20221,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(G.Mey.) A.Delgado",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -20995,7 +20238,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Poir.) Burkart",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21013,7 +20255,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Speg.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21031,7 +20272,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Vanni",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21049,7 +20289,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Mohlenbr.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21067,7 +20306,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Choisy",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21085,7 +20323,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "A.St.-Hil.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21103,7 +20340,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "A.St.-Hil.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21121,7 +20357,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Klatt",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21139,7 +20374,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Benth.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21157,7 +20391,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Benth.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21175,7 +20408,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Benth.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21193,7 +20425,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Benth.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21211,7 +20442,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Benth.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21229,7 +20459,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "A.St.-Hil.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21247,7 +20476,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Cham. & Schltdl.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21265,7 +20493,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "L.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21283,7 +20510,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "A.St.-Hil.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21301,7 +20527,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "L.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21319,7 +20544,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Cav.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21337,7 +20561,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(A.Gray) Fryxell",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21355,7 +20578,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "R.E.Fr.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21373,7 +20595,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Mart. & Schrank ex DC.) Triana",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21391,7 +20612,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Cogn.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21409,7 +20629,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Lindl.) Schltr.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": "",
@@ -21428,7 +20647,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Vell.) Hoehne",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21446,7 +20664,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Cham. & Schltdl.) D'Arcy",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21464,7 +20681,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Benth.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21482,7 +20698,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Spreng.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21500,7 +20715,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Nees ex Trin.) Hitchc. & Chase",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21518,7 +20732,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Nees) Nees & Meyen",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21536,7 +20749,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "P.Beauv.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21554,7 +20766,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Roseng., B.R.Arrill. & Izag.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21572,7 +20783,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Spreng.) Kuntze",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21590,7 +20800,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(E.Ekman) Barkworth",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21608,7 +20817,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "J.Presl",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21626,7 +20834,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Vahl) Desv.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21644,7 +20851,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Kunth) Nees",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21662,7 +20868,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Hack.) A.Camus",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21680,7 +20885,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Doll) S.Denham & Aliscioni",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21698,7 +20902,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Roseng., B.R.Arrill. & Izag.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21716,7 +20919,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Parodi",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21734,7 +20936,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Gardner",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21752,7 +20953,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Chodat",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21770,7 +20970,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "L.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21788,7 +20987,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Sm.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21806,7 +21004,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Aubl.) K.Schum.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21824,7 +21021,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(A.St.-Hil.) DC.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21842,7 +21038,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Cham. & Schltdl.) Standl.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21860,7 +21055,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Cham. & Schltdl.) Dempster",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21878,7 +21072,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Cham. & Schltdl.) Steud.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21896,7 +21089,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Hook.) Schinz & Thell.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21914,7 +21106,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "Jacq.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21932,7 +21123,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "(Spreng.) Briq.",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""
@@ -21950,7 +21140,6 @@ const PLANTAS = [
     "emoji": "🌿",
     "descricao": "",
     "autoridade": "",
-    "distribuicao": "",
     "identificacao": "",
     "fotografia": "",
     "localFotografia": ""

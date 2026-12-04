@@ -290,7 +290,8 @@ function renderConservacao(p) {
       </div>`;
   }
   // Selo de status: só se há fonte oficial (mesmo NE só aparece se alguma fonte classificou como tal)
-  if (p.status && p.fonteStatus) {
+  // NE e DD não exibem selo (só LC para cima, além de EXO)
+  if (p.status && p.fonteStatus && !['NE', 'DD'].includes(p.status)) {
     const fonteStatus = p.fonteStatus;
     if (REF_NUMBER[fonteStatus]) {
       usedRefs.add(fonteStatus);
@@ -517,7 +518,6 @@ function render(p) {
     infoBlock(_t('especie.info.filotaxia'), p.filotaxia),
     infoBlock(_t('especie.info.formaVida'), p.formaVida),
     infoBlock(_t('especie.info.substrato'), p.substrato),
-    infoBlock(_t('especie.info.distribuicao'), p.distribuicao),
     renderConservacao(p),
     infoBlock(_t('especie.info.indicadora'), p.indicadoraEstagio),
     infoBlock(_t('especie.info.descricao'), p.descricao)

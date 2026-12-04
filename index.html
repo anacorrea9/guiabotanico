@@ -673,7 +673,7 @@
     }
 
     grid.innerHTML = items.map(p => {
-      const hasStatus = !!(p.status && p.fonteStatus);
+      const hasStatus = !!(p.status && p.fonteStatus && !['NE', 'DD'].includes(p.status));
       const si = hasStatus ? (STATUS_INFO[p.status] || STATUS_INFO['NE']) : null;
       const hasRare = !!(p.raraEndemica && p.fonteRaridade);
       return `
@@ -735,7 +735,7 @@
     const p = PLANTAS.find(x => x.id === id);
     if (!p) return;
     const _t = (k) => (window.i18n ? window.i18n.t(k) : k);
-    const hasStatus = !!(p.status && p.fonteStatus);
+    const hasStatus = !!(p.status && p.fonteStatus && !['NE', 'DD'].includes(p.status));
     const si = hasStatus ? (STATUS_INFO[p.status] || STATUS_INFO['NE']) : null;
     const hasRare = !!(p.raraEndemica && p.fonteRaridade);
     const statusLabel = hasStatus ? (_t('filters.status.' + p.status) || si.label) : '';
